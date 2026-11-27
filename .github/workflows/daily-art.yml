@@ -1,0 +1,92 @@
+name: KindleHub Daily Artwork
+
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: kindlehub-daily
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    env:
+      TZ: Europe/Bucharest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-dejavu-core
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate daily artwork
+        run: python artwork.py
+
+      - name: Prepare website
+        run: |
+          mkdir -p docs/api
+          cp dashboards/daily_art.png docs/daily_art.png
+          touch docs/.nojekyll
+
+          cat > docs/api/display <<'EOF'
+          {
+            "status": 0,
+            "image_url": "https://vcristian.github.io/KindleHub/daily_art.png",
+            "filename": "daily_art.png",
+            "refresh_rate": 86400
+          }
+          EOF
+
+      - name: Preserve artwork history and cache
+        run: |
+          git config user.name "KindleHub Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          find artwork -name "cleveland_*.png" -mtime +7 -delete
+
+          git add artwork docs
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update daily museum artwork"
+            git push
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: generate
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
