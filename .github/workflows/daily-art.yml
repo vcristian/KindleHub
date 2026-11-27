@@ -1,8 +1,10 @@
-name: KindleHub Daily Artwork
+
+name: KindleHub Content Update
 
 on:
   schedule:
     - cron: '17 2 * * *'
+    - cron: '37 */2 * * *'
   workflow_dispatch:
 
 permissions:
@@ -39,9 +41,13 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Generate daily artwork
+        id: artwork
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 2 * * *'
+        continue-on-error: true
         run: python artwork.py
 
-      - name: Prepare website
+      - name: Prepare artwork website
+        if: steps.artwork.outcome == 'success'
         run: |
           mkdir -p docs/api
 
@@ -52,8 +58,6 @@ jobs:
 
           cp dashboards/daily_art.png "docs/${FILENAME}"
           cp dashboards/daily_art.png docs/daily_art.png
-
-          touch docs/.nojekyll
 
           cat > docs/api/display <<EOF
           {
@@ -66,7 +70,17 @@ jobs:
 
           cat docs/api/display
 
-      - name: Preserve artwork history and cache
+      - name: Generate weather dashboard
+        id: weather
+        continue-on-error: true
+        run: python weather.py
+
+      - name: Prepare website
+        run: |
+          mkdir -p docs/api
+          touch docs/.nojekyll
+
+      - name: Preserve generated content
         run: |
           git config user.name "KindleHub Bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -76,7 +90,7 @@ jobs:
           git add artwork docs
 
           if ! git diff --cached --quiet; then
-            git commit -m "Update daily museum artwork"
+            git commit -m "Update KindleHub content"
             git push
           fi
 
