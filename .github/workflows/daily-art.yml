@@ -4,7 +4,6 @@ name: KindleHub Content Update
 on:
   schedule:
     - cron: '17 2 * * *'
-    - cron: '37 */2 * * *' 
   workflow_dispatch: 
 
 permissions:
