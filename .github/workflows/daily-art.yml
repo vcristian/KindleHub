@@ -44,17 +44,27 @@ jobs:
       - name: Prepare website
         run: |
           mkdir -p docs/api
+
+          HASH=$(sha256sum dashboards/daily_art.png | cut -c1-16)
+          FILENAME="artwork_${HASH}.png"
+
+          rm -f docs/artwork_*.png
+
+          cp dashboards/daily_art.png "docs/${FILENAME}"
           cp dashboards/daily_art.png docs/daily_art.png
+
           touch docs/.nojekyll
 
-          cat > docs/api/display <<'EOF'
+          cat > docs/api/display <<EOF
           {
             "status": 0,
-            "image_url": "https://vcristian.github.io/KindleHub/daily_art.png",
-            "filename": "daily_art.png",
+            "image_url": "https://vcristian.github.io/KindleHub/${FILENAME}",
+            "filename": "${FILENAME}",
             "refresh_rate": 300
           }
           EOF
+
+          cat docs/api/display
 
       - name: Preserve artwork history and cache
         run: |
