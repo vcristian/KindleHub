@@ -69,7 +69,13 @@ jobs:
           EOF
 
           cat docs/api/display
-
+      
+      - name: Generate daily history
+        id: history
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 2 * * *'
+        continue-on-error: true
+        run: python history.py
+        
       - name: Generate weather dashboard
         id: weather
         continue-on-error: true
