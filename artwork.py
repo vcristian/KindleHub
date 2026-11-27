@@ -110,19 +110,19 @@ def get_artwork():
 def render(art, original):
     gray = ImageOps.grayscale(original)
     gray = ImageOps.autocontrast(gray, cutoff=1)
-    gray.thumbnail((1012, 1170), Image.Resampling.LANCZOS)
+    gray = ImageOps.contain(gray, (1048, 1340), Image.Resampling.LANCZOS)
 
     canvas = Image.new("L", (WIDTH, HEIGHT), 255)
 
     x = (WIDTH - gray.width) // 2
-    y = 80 + (1170 - gray.height) // 2
+    y = 8 + (1340 - gray.height) // 2
     canvas.paste(gray, (x, y))
 
     draw = ImageDraw.Draw(canvas)
 
-    header = ImageFont.truetype("DejaVuSans.ttf", 24)
-    title_font = ImageFont.truetype("DejaVuSans-Bold.ttf", 34)
-    info_font = ImageFont.truetype("DejaVuSans.ttf", 25)
+    header = ImageFont.truetype("DejaVuSans.ttf", 18)
+    title_font = ImageFont.truetype("DejaVuSans-Bold.ttf", 26)
+    info_font = ImageFont.truetype("DejaVuSans.ttf", 21)
 
     title = art.get("title") or "Untitled"
     creators = art.get("creators") or []
@@ -138,7 +138,7 @@ def render(art, original):
         text = " ".join(str(text).split())
         shortened = text
 
-        while draw.textlength(shortened, font=font) > 1012:
+        while draw.textlength(shortened, font=font) > 1048:
             text = text[:-1]
             shortened = text.rstrip() + "…"
 
@@ -150,13 +150,11 @@ def render(art, original):
             anchor="mm"
         )
 
-    centered_fit("ARTWORK OF THE DAY", 40, header)
+    draw.line((12, 1354, 1060, 1354), fill=0, width=1)
 
-    draw.line((50, 1270, 1022, 1270), fill=0, width=2)
-
-    centered_fit(title, 1310, title_font)
-    centered_fit(f"{artist} | {year}", 1360, info_font)
-    centered_fit("Cleveland Museum of Art", 1410, header)
+    centered_fit(title, 1374, title_font)
+    centered_fit(f"{artist} | {year}", 1404, info_font)
+    centered_fit("Cleveland Museum of Art", 1430, header)
 
     canvas.save(DAILY)
     canvas.save(OUTPUT)

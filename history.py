@@ -71,7 +71,10 @@ def render(events, pic, credit, date):
     y=110
     if pic:
         im.paste(pic,((1072-pic.width)//2,y)); y+=pic.height+12
-        y=block('Illustration: '+(credit['artist'] or credit['file'])+' · '+credit['license'],48,y,976,20,2)+14
+        artist=credit['artist'].strip()
+        unknown=not artist or bool(re.fullmatch(r'(?:unknown(?: author| artist)?|anonymous|author unknown)(?:[\s.,;·/]+(?:unknown(?: author| artist)?|anonymous|author unknown))*',artist,re.I))
+        label='Illustration: '+credit['license'] if unknown else 'Illustration: '+artist+' · '+credit['license']
+        y=block(label,48,y,976,20,2)+14
     e=events[0]; text(48,y,str(e['year']),58,True); y+=72
     y=block(e['text'],48,y,976,32,5)+18; rule(y); y+=22
     text(48,y,'ALSO ON THIS DAY',28,True); y+=45
