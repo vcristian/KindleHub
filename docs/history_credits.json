@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-27T17:38:47.258071+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/11/27",
+  "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "events": [
+    {
+      "year": 1895,
+      "text": "Swedish chemist and industrialist Alfred Nobel (pictured) signed his last will and testament, setting aside the bulk of his estate to establish the Nobel Prize after his death.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alfred_Nobel",
+        "https://en.wikipedia.org/wiki/Nobel_Prize"
+      ]
+    },
+    {
+      "year": 2001,
+      "text": "Astronomers announced the detection of sodium in the atmosphere of the extrasolar planet HD 209458 b, the first exoplanet atmosphere to be measured.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sodium",
+        "https://en.wikipedia.org/wiki/Exoplanet",
+        "https://en.wikipedia.org/wiki/HD_209458_b",
+        "https://en.wikipedia.org/wiki/Extraterrestrial_atmosphere"
+      ]
+    },
+    {
+      "year": 2009,
+      "text": "Lady Gaga performed the first concert of The Monster Ball Tour, which became the highest-grossing tour in history for a debut headlining artist.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lady_Gaga",
+        "https://en.wikipedia.org/wiki/The_Monster_Ball_Tour"
+      ]
+    },
+    {
+      "year": 1944,
+      "text": "Between 3,500 and 4,000 tonnes of ordnance exploded at the RAF Fauld underground munitions storage depot in the largest non-nuclear explosion in the United Kingdom.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/RAF_Fauld_explosion",
+        "https://en.wikipedia.org/wiki/RAF_Fauld",
+        "https://en.wikipedia.org/wiki/Largest_artificial_non-nuclear_explosions"
+      ]
+    }
+  ],
+  "image": {
+    "file": "Alfred_Nobel3.jpg",
+    "artist": "Unknown author Unknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfred_Nobel3.jpg",
+    "license_url": ""
+  },
+  "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
+}
