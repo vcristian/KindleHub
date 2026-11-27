@@ -75,11 +75,6 @@ jobs:
         continue-on-error: true
         run: python history.py
         
-      - name: Generate weather dashboard
-        id: weather
-        continue-on-error: true
-        run: python weather.py
-
       - name: Prepare website
         run: |
           mkdir -p docs/api
