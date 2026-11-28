@@ -1,49 +1,55 @@
 {
-  "date": "2026-11-27T23:31:52.925900+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/11/27",
+  "date": "2026-11-28T12:25:42.651980+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/11/28",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1895,
-      "text": "Swedish chemist and industrialist Alfred Nobel (pictured) signed his last will and testament, setting aside the bulk of his estate to establish the Nobel Prize after his death.",
+      "year": 1660,
+      "text": "Robert Boyle, John Wilkins, Christopher Wren and other leading scientists met at Gresham College in London to found a learned society, now known as the Royal Society (coat of arms pictured).",
       "sources": [
-        "https://en.wikipedia.org/wiki/Alfred_Nobel",
-        "https://en.wikipedia.org/wiki/Nobel_Prize"
+        "https://en.wikipedia.org/wiki/Robert_Boyle",
+        "https://en.wikipedia.org/wiki/John_Wilkins",
+        "https://en.wikipedia.org/wiki/Christopher_Wren",
+        "https://en.wikipedia.org/wiki/Gresham_College",
+        "https://en.wikipedia.org/wiki/Learned_society",
+        "https://en.wikipedia.org/wiki/Royal_Society"
       ]
     },
     {
-      "year": 2001,
-      "text": "Astronomers announced the detection of sodium in the atmosphere of the extrasolar planet HD 209458 b, the first exoplanet atmosphere to be measured.",
+      "year": 1967,
+      "text": "Jocelyn Bell Burnell noticed a \"bit of scruff\" in data from a radio telescope, which turned out to be from PSR B1919+21, the first discovered pulsar.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Sodium",
-        "https://en.wikipedia.org/wiki/Exoplanet",
-        "https://en.wikipedia.org/wiki/HD_209458_b",
-        "https://en.wikipedia.org/wiki/Extraterrestrial_atmosphere"
+        "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell",
+        "https://en.wikipedia.org/wiki/Radio_telescope",
+        "https://en.wikipedia.org/wiki/PSR_B1919%2B21",
+        "https://en.wikipedia.org/wiki/Pulsar"
       ]
     },
     {
-      "year": 2009,
-      "text": "Lady Gaga performed the first concert of The Monster Ball Tour, which became the highest-grossing tour in history for a debut headlining artist.",
+      "year": 1470,
+      "text": "Đại Việt emperor Lê Thánh Tông launched a military expedition against Champa, beginning the Champa–Đại Việt War.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Lady_Gaga",
-        "https://en.wikipedia.org/wiki/The_Monster_Ball_Tour"
+        "https://en.wikipedia.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t",
+        "https://en.wikipedia.org/wiki/L%C3%AA_Th%C3%A1nh_T%C3%B4ng",
+        "https://en.wikipedia.org/wiki/Champa",
+        "https://en.wikipedia.org/wiki/Champa%E2%80%93%C4%90%E1%BA%A1i_Vi%E1%BB%87t_War_(1471)"
       ]
     },
     {
-      "year": 1944,
-      "text": "Between 3,500 and 4,000 tonnes of ordnance exploded at the RAF Fauld underground munitions storage depot in the largest non-nuclear explosion in the United Kingdom.",
+      "year": 2016,
+      "text": "LaMia Flight 2933 crashed near Medellín, Colombia, killing 71 people, many of whom were players from Chapecoense Football Club.",
       "sources": [
-        "https://en.wikipedia.org/wiki/RAF_Fauld_explosion",
-        "https://en.wikipedia.org/wiki/RAF_Fauld",
-        "https://en.wikipedia.org/wiki/Largest_artificial_non-nuclear_explosions"
+        "https://en.wikipedia.org/wiki/LaMia_Flight_2933",
+        "https://en.wikipedia.org/wiki/Medell%C3%ADn",
+        "https://en.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol"
       ]
     }
   ],
   "image": {
-    "file": "Alfred_Nobel3.jpg",
-    "artist": "Unknown author Unknown author",
+    "file": "Bp_John_Wilkins.jpg",
+    "artist": "Attributed to John Greenhill",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Alfred_Nobel3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bp_John_Wilkins.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
