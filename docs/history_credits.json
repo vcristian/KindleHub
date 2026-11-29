@@ -1,55 +1,54 @@
 {
-  "date": "2026-11-28T12:25:42.651980+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/11/28",
+  "date": "2026-11-29T12:22:34.171683+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/11/29",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1660,
-      "text": "Robert Boyle, John Wilkins, Christopher Wren and other leading scientists met at Gresham College in London to found a learned society, now known as the Royal Society (coat of arms pictured).",
+      "year": 2007,
+      "text": "During their trial for the 2003 Oakwood mutiny, Philippine soldiers led by Senator Antonio Trillanes mutinied and seized a conference room at The Peninsula Manila in Makati.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Robert_Boyle",
-        "https://en.wikipedia.org/wiki/John_Wilkins",
-        "https://en.wikipedia.org/wiki/Christopher_Wren",
-        "https://en.wikipedia.org/wiki/Gresham_College",
-        "https://en.wikipedia.org/wiki/Learned_society",
-        "https://en.wikipedia.org/wiki/Royal_Society"
+        "https://en.wikipedia.org/wiki/Oakwood_mutiny",
+        "https://en.wikipedia.org/wiki/Antonio_Trillanes",
+        "https://en.wikipedia.org/wiki/Manila_Peninsula_siege",
+        "https://en.wikipedia.org/wiki/The_Peninsula_Manila",
+        "https://en.wikipedia.org/wiki/Makati"
       ]
     },
     {
-      "year": 1967,
-      "text": "Jocelyn Bell Burnell noticed a \"bit of scruff\" in data from a radio telescope, which turned out to be from PSR B1919+21, the first discovered pulsar.",
+      "year": 2012,
+      "text": "In resolution 67/19, the United Nations General Assembly voted to accord the status of a non-member observer state to Palestine.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell",
-        "https://en.wikipedia.org/wiki/Radio_telescope",
-        "https://en.wikipedia.org/wiki/PSR_B1919%2B21",
-        "https://en.wikipedia.org/wiki/Pulsar"
+        "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_resolution_67%2F19",
+        "https://en.wikipedia.org/wiki/United_Nations_General_Assembly",
+        "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_observers",
+        "https://en.wikipedia.org/wiki/Palestine"
       ]
     },
     {
-      "year": 1470,
-      "text": "Đại Việt emperor Lê Thánh Tông launched a military expedition against Champa, beginning the Champa–Đại Việt War.",
+      "year": 1982,
+      "text": "Michael Jackson's Thriller, the best-selling album of all time, was released.",
       "sources": [
-        "https://en.wikipedia.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t",
-        "https://en.wikipedia.org/wiki/L%C3%AA_Th%C3%A1nh_T%C3%B4ng",
-        "https://en.wikipedia.org/wiki/Champa",
-        "https://en.wikipedia.org/wiki/Champa%E2%80%93%C4%90%E1%BA%A1i_Vi%E1%BB%87t_War_(1471)"
+        "https://en.wikipedia.org/wiki/Michael_Jackson",
+        "https://en.wikipedia.org/wiki/Thriller_(album)",
+        "https://en.wikipedia.org/wiki/List_of_best-selling_albums"
       ]
     },
     {
-      "year": 2016,
-      "text": "LaMia Flight 2933 crashed near Medellín, Colombia, killing 71 people, many of whom were players from Chapecoense Football Club.",
+      "year": 1979,
+      "text": "The Tellico Dam project was completed by the Tennessee Valley Authority despite being ordered to shut down from the Supreme Court of the United States' decision in Tennessee Valley Authority v. Hill.",
       "sources": [
-        "https://en.wikipedia.org/wiki/LaMia_Flight_2933",
-        "https://en.wikipedia.org/wiki/Medell%C3%ADn",
-        "https://en.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol"
+        "https://en.wikipedia.org/wiki/Tellico_Dam",
+        "https://en.wikipedia.org/wiki/Tennessee_Valley_Authority",
+        "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States",
+        "https://en.wikipedia.org/wiki/Tennessee_Valley_Authority_v._Hill"
       ]
     }
   ],
   "image": {
-    "file": "Bp_John_Wilkins.jpg",
-    "artist": "Attributed to John Greenhill",
+    "file": "Sen._Antonio_“Sonny”_Trillanes_IV,_2014_Portrait_(cropped).jpg",
+    "artist": "Antonio Trillanes IV",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Bp_John_Wilkins.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sen._Antonio_%E2%80%9CSonny%E2%80%9D_Trillanes_IV,_2014_Portrait_(cropped).jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
