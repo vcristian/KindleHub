@@ -1,54 +1,52 @@
 {
-  "date": "2026-11-29T12:22:34.171683+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/11/29",
+  "date": "2026-11-30T13:34:10.696833+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/11/30",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 2007,
-      "text": "During their trial for the 2003 Oakwood mutiny, Philippine soldiers led by Senator Antonio Trillanes mutinied and seized a conference room at The Peninsula Manila in Makati.",
+      "year": 1936,
+      "text": "English mathematician Alan Turing published the first details of the Turing machine, an abstract device that can simulate the logic of any computer algorithm by manipulating symbols.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Oakwood_mutiny",
-        "https://en.wikipedia.org/wiki/Antonio_Trillanes",
-        "https://en.wikipedia.org/wiki/Manila_Peninsula_siege",
-        "https://en.wikipedia.org/wiki/The_Peninsula_Manila",
-        "https://en.wikipedia.org/wiki/Makati"
+        "https://en.wikipedia.org/wiki/Alan_Turing",
+        "https://en.wikipedia.org/wiki/Turing_machine",
+        "https://en.wikipedia.org/wiki/Abstract_machine",
+        "https://en.wikipedia.org/wiki/Algorithm"
       ]
     },
     {
-      "year": 2012,
-      "text": "In resolution 67/19, the United Nations General Assembly voted to accord the status of a non-member observer state to Palestine.",
+      "year": 1803,
+      "text": "An expedition led by Francisco Javier de Balmis departed A Coruña, Spain, with the aim of vaccinating millions in South America and Asia against smallpox.",
       "sources": [
-        "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_resolution_67%2F19",
-        "https://en.wikipedia.org/wiki/United_Nations_General_Assembly",
-        "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_observers",
-        "https://en.wikipedia.org/wiki/Palestine"
+        "https://en.wikipedia.org/wiki/Balmis_Expedition",
+        "https://en.wikipedia.org/wiki/Francisco_Javier_de_Balmis",
+        "https://en.wikipedia.org/wiki/A_Coru%C3%B1a",
+        "https://en.wikipedia.org/wiki/Smallpox"
       ]
     },
     {
-      "year": 1982,
-      "text": "Michael Jackson's Thriller, the best-selling album of all time, was released.",
+      "year": 2018,
+      "text": "A magnitude-7.1 earthquake (aftermath pictured) hit Anchorage, Alaska, causing 117 injuries.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Michael_Jackson",
-        "https://en.wikipedia.org/wiki/Thriller_(album)",
-        "https://en.wikipedia.org/wiki/List_of_best-selling_albums"
+        "https://en.wikipedia.org/wiki/2018_Anchorage_earthquake",
+        "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska"
       ]
     },
     {
       "year": 1979,
-      "text": "The Tellico Dam project was completed by the Tennessee Valley Authority despite being ordered to shut down from the Supreme Court of the United States' decision in Tennessee Valley Authority v. Hill.",
+      "text": "The Wall, a rock opera and concept album by the English band Pink Floyd, was first released.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Tellico_Dam",
-        "https://en.wikipedia.org/wiki/Tennessee_Valley_Authority",
-        "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States",
-        "https://en.wikipedia.org/wiki/Tennessee_Valley_Authority_v._Hill"
+        "https://en.wikipedia.org/wiki/The_Wall",
+        "https://en.wikipedia.org/wiki/Rock_opera",
+        "https://en.wikipedia.org/wiki/Concept_album",
+        "https://en.wikipedia.org/wiki/Pink_Floyd"
       ]
     }
   ],
   "image": {
-    "file": "Sen._Antonio_“Sonny”_Trillanes_IV,_2014_Portrait_(cropped).jpg",
-    "artist": "Antonio Trillanes IV",
+    "file": "Alan_turing_header.jpg",
+    "artist": "Elliott & Fry",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Sen._Antonio_%E2%80%9CSonny%E2%80%9D_Trillanes_IV,_2014_Portrait_(cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
