@@ -1,52 +1,52 @@
 {
-  "date": "2026-11-30T13:34:10.696833+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/11/30",
+  "date": "2026-12-01T21:15:47.571924+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/01",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1936,
-      "text": "English mathematician Alan Turing published the first details of the Turing machine, an abstract device that can simulate the logic of any computer algorithm by manipulating symbols.",
+      "year": 1974,
+      "text": "Two Boeing 727s, TWA Flight 514 and Northwest Orient Airlines Flight 6231, crashed in the eastern United States in unrelated circumstances, killing 95 people on board both aircraft.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Alan_Turing",
-        "https://en.wikipedia.org/wiki/Turing_machine",
-        "https://en.wikipedia.org/wiki/Abstract_machine",
-        "https://en.wikipedia.org/wiki/Algorithm"
+        "https://en.wikipedia.org/wiki/Boeing_727",
+        "https://en.wikipedia.org/wiki/TWA_Flight_514",
+        "https://en.wikipedia.org/wiki/Northwest_Orient_Airlines_Flight_6231"
       ]
     },
     {
-      "year": 1803,
-      "text": "An expedition led by Francisco Javier de Balmis departed A Coruña, Spain, with the aim of vaccinating millions in South America and Asia against smallpox.",
+      "year": 1958,
+      "text": "The musical Flower Drum Song by Rodgers and Hammerstein premiered on Broadway.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Balmis_Expedition",
-        "https://en.wikipedia.org/wiki/Francisco_Javier_de_Balmis",
-        "https://en.wikipedia.org/wiki/A_Coru%C3%B1a",
-        "https://en.wikipedia.org/wiki/Smallpox"
+        "https://en.wikipedia.org/wiki/Flower_Drum_Song",
+        "https://en.wikipedia.org/wiki/Rodgers_and_Hammerstein",
+        "https://en.wikipedia.org/wiki/Broadway_theatre"
       ]
     },
     {
-      "year": 2018,
-      "text": "A magnitude-7.1 earthquake (aftermath pictured) hit Anchorage, Alaska, causing 117 injuries.",
+      "year": 2019,
+      "text": "Vivianne Miedema scored six goals and had four assists for Arsenal W.F.C. in their 11–1 victory over Bristol City W.F.C., which broke the record for the most goals scored in a FA Women's Super League match.",
       "sources": [
-        "https://en.wikipedia.org/wiki/2018_Anchorage_earthquake",
-        "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska"
+        "https://en.wikipedia.org/wiki/Vivianne_Miedema",
+        "https://en.wikipedia.org/wiki/Assist_(association_football)",
+        "https://en.wikipedia.org/wiki/Arsenal_W.F.C.",
+        "https://en.wikipedia.org/wiki/Arsenal_Women_11%E2%80%931_Bristol_City_Women",
+        "https://en.wikipedia.org/wiki/Bristol_City_W.F.C.",
+        "https://en.wikipedia.org/wiki/Women's_Super_League"
       ]
     },
     {
-      "year": 1979,
-      "text": "The Wall, a rock opera and concept album by the English band Pink Floyd, was first released.",
+      "year": 1991,
+      "text": "A referendum held to ratify the Act of Declaration of Independence of Ukraine passed with more than 92 percent of the vote.",
       "sources": [
-        "https://en.wikipedia.org/wiki/The_Wall",
-        "https://en.wikipedia.org/wiki/Rock_opera",
-        "https://en.wikipedia.org/wiki/Concept_album",
-        "https://en.wikipedia.org/wiki/Pink_Floyd"
+        "https://en.wikipedia.org/wiki/1991_Ukrainian_independence_referendum",
+        "https://en.wikipedia.org/wiki/Declaration_of_Independence_of_Ukraine"
       ]
     }
   ],
   "image": {
-    "file": "Alan_turing_header.jpg",
-    "artist": "Elliott & Fry",
+    "file": "Northwest_Orient_Airlines_Boeing_727-251_N274US_at_Fort_Lauderdale_Int'l_Airport,_31_January_1970.jpg",
+    "artist": "Original Photographer Unknown",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Northwest_Orient_Airlines_Boeing_727-251_N274US_at_Fort_Lauderdale_Int%27l_Airport,_31_January_1970.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
