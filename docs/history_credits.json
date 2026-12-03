@@ -1,52 +1,53 @@
 {
-  "date": "2026-12-01T21:15:47.571924+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/01",
+  "date": "2026-12-03T02:27:19.419179+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/03",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1974,
-      "text": "Two Boeing 727s, TWA Flight 514 and Northwest Orient Airlines Flight 6231, crashed in the eastern United States in unrelated circumstances, killing 95 people on board both aircraft.",
+      "year": 1904,
+      "text": "Himalia, Jupiter's largest irregular moon, was discovered by Charles Dillon Perrine at the Lick Observatory in California.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Boeing_727",
-        "https://en.wikipedia.org/wiki/TWA_Flight_514",
-        "https://en.wikipedia.org/wiki/Northwest_Orient_Airlines_Flight_6231"
+        "https://en.wikipedia.org/wiki/Himalia_(moon)",
+        "https://en.wikipedia.org/wiki/Moons_of_Jupiter",
+        "https://en.wikipedia.org/wiki/Irregular_moon",
+        "https://en.wikipedia.org/wiki/Charles_Dillon_Perrine",
+        "https://en.wikipedia.org/wiki/Lick_Observatory"
       ]
     },
     {
-      "year": 1958,
-      "text": "The musical Flower Drum Song by Rodgers and Hammerstein premiered on Broadway.",
+      "year": 1994,
+      "text": "Sony released the PlayStation, the first computer entertainment platform to ship 100 million units.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Flower_Drum_Song",
-        "https://en.wikipedia.org/wiki/Rodgers_and_Hammerstein",
-        "https://en.wikipedia.org/wiki/Broadway_theatre"
+        "https://en.wikipedia.org/wiki/Sony_Interactive_Entertainment",
+        "https://en.wikipedia.org/wiki/PlayStation_(console)"
       ]
     },
     {
-      "year": 2019,
-      "text": "Vivianne Miedema scored six goals and had four assists for Arsenal W.F.C. in their 11–1 victory over Bristol City W.F.C., which broke the record for the most goals scored in a FA Women's Super League match.",
+      "year": 1976,
+      "text": "Jamaican reggae musician Bob Marley survived an assassination attempt by seven gunmen in Kingston.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Vivianne_Miedema",
-        "https://en.wikipedia.org/wiki/Assist_(association_football)",
-        "https://en.wikipedia.org/wiki/Arsenal_W.F.C.",
-        "https://en.wikipedia.org/wiki/Arsenal_Women_11%E2%80%931_Bristol_City_Women",
-        "https://en.wikipedia.org/wiki/Bristol_City_W.F.C.",
-        "https://en.wikipedia.org/wiki/Women's_Super_League"
+        "https://en.wikipedia.org/wiki/Reggae",
+        "https://en.wikipedia.org/wiki/Bob_Marley",
+        "https://en.wikipedia.org/wiki/Attempted_assassination_of_Bob_Marley",
+        "https://en.wikipedia.org/wiki/Kingston%2C_Jamaica"
       ]
     },
     {
-      "year": 1991,
-      "text": "A referendum held to ratify the Act of Declaration of Independence of Ukraine passed with more than 92 percent of the vote.",
+      "year": 1937,
+      "text": "Rupert Bruce-Mitford, the spiritus rector of research on the Sutton Hoo ship burial, joined the British Museum.",
       "sources": [
-        "https://en.wikipedia.org/wiki/1991_Ukrainian_independence_referendum",
-        "https://en.wikipedia.org/wiki/Declaration_of_Independence_of_Ukraine"
+        "https://en.wikipedia.org/wiki/Rupert_Bruce-Mitford",
+        "https://en.wikipedia.org/wiki/Sutton_Hoo",
+        "https://en.wikipedia.org/wiki/Ship_burial",
+        "https://en.wikipedia.org/wiki/British_Museum"
       ]
     }
   ],
   "image": {
-    "file": "Northwest_Orient_Airlines_Boeing_727-251_N274US_at_Fort_Lauderdale_Int'l_Airport,_31_January_1970.jpg",
-    "artist": "Original Photographer Unknown",
+    "file": "Himalia.png",
+    "artist": "NASA/JPL/University of Arizona",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Northwest_Orient_Airlines_Boeing_727-251_N274US_at_Fort_Lauderdale_Int%27l_Airport,_31_January_1970.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalia.png",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
