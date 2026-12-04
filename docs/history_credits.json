@@ -1,53 +1,48 @@
 {
-  "date": "2026-12-03T02:27:19.419179+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/03",
+  "date": "2026-12-04T05:11:12.756027+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/04",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1904,
-      "text": "Himalia, Jupiter's largest irregular moon, was discovered by Charles Dillon Perrine at the Lick Observatory in California.",
+      "year": 2017,
+      "text": "\"Il Canto degli Italiani\", a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, officially became the national anthem of Italy.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Himalia_(moon)",
-        "https://en.wikipedia.org/wiki/Moons_of_Jupiter",
-        "https://en.wikipedia.org/wiki/Irregular_moon",
-        "https://en.wikipedia.org/wiki/Charles_Dillon_Perrine",
-        "https://en.wikipedia.org/wiki/Lick_Observatory"
+        "https://en.wikipedia.org/wiki/Canto_degli_italiani",
+        "https://en.wikipedia.org/wiki/Goffredo_Mameli",
+        "https://en.wikipedia.org/wiki/Michele_Novaro",
+        "https://en.wikipedia.org/wiki/National_anthem"
       ]
     },
     {
-      "year": 1994,
-      "text": "Sony released the PlayStation, the first computer entertainment platform to ship 100 million units.",
+      "year": 2006,
+      "text": "Six black teenagers assaulted a white student in Jena, Louisiana; the subsequent court cases became a cause célèbre for perceived racial injustice in the United States.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Sony_Interactive_Entertainment",
-        "https://en.wikipedia.org/wiki/PlayStation_(console)"
+        "https://en.wikipedia.org/wiki/Jena_Six",
+        "https://en.wikipedia.org/wiki/Jena%2C_Louisiana",
+        "https://en.wikipedia.org/wiki/Cause_c%C3%A9l%C3%A8bre"
       ]
     },
     {
-      "year": 1976,
-      "text": "Jamaican reggae musician Bob Marley survived an assassination attempt by seven gunmen in Kingston.",
+      "year": 1986,
+      "text": "The MV Amazon Venture oil tanker starts leaking while at the port of Savannah, resulting in an oil spill of approximately 500,000 US gallons (1,900,000 L).",
       "sources": [
-        "https://en.wikipedia.org/wiki/Reggae",
-        "https://en.wikipedia.org/wiki/Bob_Marley",
-        "https://en.wikipedia.org/wiki/Attempted_assassination_of_Bob_Marley",
-        "https://en.wikipedia.org/wiki/Kingston%2C_Jamaica"
+        "https://en.wikipedia.org/wiki/Port_of_Savannah",
+        "https://en.wikipedia.org/wiki/Amazon_Venture_oil_spill"
       ]
     },
     {
-      "year": 1937,
-      "text": "Rupert Bruce-Mitford, the spiritus rector of research on the Sutton Hoo ship burial, joined the British Museum.",
+      "year": 1980,
+      "text": "The English rock group Led Zeppelin officially disbanded.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Rupert_Bruce-Mitford",
-        "https://en.wikipedia.org/wiki/Sutton_Hoo",
-        "https://en.wikipedia.org/wiki/Ship_burial",
-        "https://en.wikipedia.org/wiki/British_Museum"
+        "https://en.wikipedia.org/wiki/Led_Zeppelin"
       ]
     }
   ],
   "image": {
-    "file": "Himalia.png",
-    "artist": "NASA/JPL/University of Arizona",
+    "file": "Image-Inno_di_Mameli_2.jpg",
+    "artist": "Goffredo Mameli",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Himalia.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Image-Inno_di_Mameli_2.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
