@@ -1,48 +1,46 @@
 {
-  "date": "2026-12-04T05:11:12.756027+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/04",
+  "date": "2026-12-05T12:41:32.835212+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/05",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 2017,
-      "text": "\"Il Canto degli Italiani\", a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, officially became the national anthem of Italy.",
+      "year": 2007,
+      "text": "A gunman killed nine people at a shopping mall in Omaha, Nebraska.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Canto_degli_italiani",
-        "https://en.wikipedia.org/wiki/Goffredo_Mameli",
-        "https://en.wikipedia.org/wiki/Michele_Novaro",
-        "https://en.wikipedia.org/wiki/National_anthem"
+        "https://en.wikipedia.org/wiki/Westroads_Mall_shooting",
+        "https://en.wikipedia.org/wiki/Omaha%2C_Nebraska"
       ]
     },
     {
-      "year": 2006,
-      "text": "Six black teenagers assaulted a white student in Jena, Louisiana; the subsequent court cases became a cause célèbre for perceived racial injustice in the United States.",
+      "year": 1914,
+      "text": "The Imperial Trans-Antarctic Expedition began in an attempt to make the first land crossing of Antarctica.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Jena_Six",
-        "https://en.wikipedia.org/wiki/Jena%2C_Louisiana",
-        "https://en.wikipedia.org/wiki/Cause_c%C3%A9l%C3%A8bre"
+        "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
+        "https://en.wikipedia.org/wiki/Antarctica"
       ]
     },
     {
-      "year": 1986,
-      "text": "The MV Amazon Venture oil tanker starts leaking while at the port of Savannah, resulting in an oil spill of approximately 500,000 US gallons (1,900,000 L).",
+      "year": 1958,
+      "text": "Britain's first motorway, the Preston Bypass, opened to the public.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Port_of_Savannah",
-        "https://en.wikipedia.org/wiki/Amazon_Venture_oil_spill"
+        "https://en.wikipedia.org/wiki/Controlled-access_highway",
+        "https://en.wikipedia.org/wiki/Preston_Bypass"
       ]
     },
     {
-      "year": 1980,
-      "text": "The English rock group Led Zeppelin officially disbanded.",
+      "year": 1952,
+      "text": "The \"Great Smog of London\" (pictured) began and lasted for five days, causing 12,000 deaths and leading to the Clean Air Act 1956.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Led_Zeppelin"
+        "https://en.wikipedia.org/wiki/Great_Smog_of_London",
+        "https://en.wikipedia.org/wiki/Clean_Air_Act_1956"
       ]
     }
   ],
   "image": {
-    "file": "Image-Inno_di_Mameli_2.jpg",
-    "artist": "Goffredo Mameli",
+    "file": "VonMaurOmaha.jpg",
+    "artist": "Code36 at English Wikipedia",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Image-Inno_di_Mameli_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:VonMaurOmaha.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
