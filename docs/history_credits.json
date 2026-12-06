@@ -1,46 +1,55 @@
 {
-  "date": "2026-12-05T12:41:32.835212+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/05",
+  "date": "2026-12-06T12:22:04.279849+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/06",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 2007,
-      "text": "A gunman killed nine people at a shopping mall in Omaha, Nebraska.",
+      "year": 1999,
+      "text": "The Recording Industry Association of America filed a lawsuit against the peer-to-peer file sharing network Napster, alleging that the service facilitated widespread copyright infringement.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Westroads_Mall_shooting",
-        "https://en.wikipedia.org/wiki/Omaha%2C_Nebraska"
+        "https://en.wikipedia.org/wiki/Recording_Industry_Association_of_America",
+        "https://en.wikipedia.org/wiki/A%26M_Records%2C_Inc._v._Napster%2C_Inc.",
+        "https://en.wikipedia.org/wiki/Peer-to-peer_file_sharing",
+        "https://en.wikipedia.org/wiki/Napster",
+        "https://en.wikipedia.org/wiki/Copyright_infringement"
       ]
     },
     {
-      "year": 1914,
-      "text": "The Imperial Trans-Antarctic Expedition began in an attempt to make the first land crossing of Antarctica.",
+      "year": 1992,
+      "text": "The Babri Masjid in Ayodhya, India, was demolished by Hindu Kar Sevaks, who believed that it was built on the birthplace of Rama.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
-        "https://en.wikipedia.org/wiki/Antarctica"
+        "https://en.wikipedia.org/wiki/Babri_Masjid",
+        "https://en.wikipedia.org/wiki/Ayodhya",
+        "https://en.wikipedia.org/wiki/Demolition_of_the_Babri_Masjid",
+        "https://en.wikipedia.org/wiki/Sev%C4%81",
+        "https://en.wikipedia.org/wiki/Rama"
       ]
     },
     {
-      "year": 1958,
-      "text": "Britain's first motorway, the Preston Bypass, opened to the public.",
+      "year": 1990,
+      "text": "An Italian Air Force military jet, abandoned by its pilot after an on-board fire, crashed into a high school near Bologna, killing 12 students and injuring 88 other people.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Controlled-access_highway",
-        "https://en.wikipedia.org/wiki/Preston_Bypass"
+        "https://en.wikipedia.org/wiki/Italian_Air_Force",
+        "https://en.wikipedia.org/wiki/1990_Italian_Air_Force_MB-326_crash",
+        "https://en.wikipedia.org/wiki/Bologna"
       ]
     },
     {
-      "year": 1952,
-      "text": "The \"Great Smog of London\" (pictured) began and lasted for five days, causing 12,000 deaths and leading to the Clean Air Act 1956.",
+      "year": 1989,
+      "text": "25-year-old Marc Lépine, claiming to be \"fighting feminism\", killed fourteen women before committing suicide at the École Polytechnique in Montreal, Canada.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Great_Smog_of_London",
-        "https://en.wikipedia.org/wiki/Clean_Air_Act_1956"
+        "https://en.wikipedia.org/wiki/Marc_L%C3%A9pine",
+        "https://en.wikipedia.org/wiki/%C3%89cole_Polytechnique_massacre",
+        "https://en.wikipedia.org/wiki/Polytechnique_Montr%C3%A9al",
+        "https://en.wikipedia.org/wiki/Montreal"
       ]
     }
   ],
   "image": {
-    "file": "VonMaurOmaha.jpg",
-    "artist": "Code36 at English Wikipedia",
+    "file": "Copyrightpirates.jpg",
+    "artist": "Columbia Copyright Office",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:VonMaurOmaha.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Copyrightpirates.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
