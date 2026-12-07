@@ -1,55 +1,48 @@
 {
-  "date": "2026-12-06T12:22:04.279849+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/06",
+  "date": "2026-12-07T13:34:52.283767+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/07",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1999,
-      "text": "The Recording Industry Association of America filed a lawsuit against the peer-to-peer file sharing network Napster, alleging that the service facilitated widespread copyright infringement.",
+      "year": 1995,
+      "text": "The Galileo spacecraft arrived at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Recording_Industry_Association_of_America",
-        "https://en.wikipedia.org/wiki/A%26M_Records%2C_Inc._v._Napster%2C_Inc.",
-        "https://en.wikipedia.org/wiki/Peer-to-peer_file_sharing",
-        "https://en.wikipedia.org/wiki/Napster",
-        "https://en.wikipedia.org/wiki/Copyright_infringement"
+        "https://en.wikipedia.org/wiki/Galileo_(spacecraft)",
+        "https://en.wikipedia.org/wiki/Jupiter",
+        "https://en.wikipedia.org/wiki/Space_Shuttle_Atlantis",
+        "https://en.wikipedia.org/wiki/STS-34"
       ]
     },
     {
-      "year": 1992,
-      "text": "The Babri Masjid in Ayodhya, India, was demolished by Hindu Kar Sevaks, who believed that it was built on the birthplace of Rama.",
+      "year": 2015,
+      "text": "The JAXA space probe Akatsuki  entered into orbit around Venus to study the planet's atmosphere, five years after its first attempt failed.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Babri_Masjid",
-        "https://en.wikipedia.org/wiki/Ayodhya",
-        "https://en.wikipedia.org/wiki/Demolition_of_the_Babri_Masjid",
-        "https://en.wikipedia.org/wiki/Sev%C4%81",
-        "https://en.wikipedia.org/wiki/Rama"
+        "https://en.wikipedia.org/wiki/JAXA",
+        "https://en.wikipedia.org/wiki/Akatsuki_(spacecraft)",
+        "https://en.wikipedia.org/wiki/Atmosphere_of_Venus"
       ]
     },
     {
-      "year": 1990,
-      "text": "An Italian Air Force military jet, abandoned by its pilot after an on-board fire, crashed into a high school near Bologna, killing 12 students and injuring 88 other people.",
+      "year": 1988,
+      "text": "A magnitude-6.8 earthquake struck the Spitak region of Armenia, killing at least 25,000 people.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Italian_Air_Force",
-        "https://en.wikipedia.org/wiki/1990_Italian_Air_Force_MB-326_crash",
-        "https://en.wikipedia.org/wiki/Bologna"
+        "https://en.wikipedia.org/wiki/1988_Armenian_earthquake",
+        "https://en.wikipedia.org/wiki/Spitak"
       ]
     },
     {
-      "year": 1989,
-      "text": "25-year-old Marc Lépine, claiming to be \"fighting feminism\", killed fourteen women before committing suicide at the École Polytechnique in Montreal, Canada.",
+      "year": 1975,
+      "text": "The Indonesian military began a lengthy occupation of East Timor under the pretext of anti-colonialism.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Marc_L%C3%A9pine",
-        "https://en.wikipedia.org/wiki/%C3%89cole_Polytechnique_massacre",
-        "https://en.wikipedia.org/wiki/Polytechnique_Montr%C3%A9al",
-        "https://en.wikipedia.org/wiki/Montreal"
+        "https://en.wikipedia.org/wiki/Indonesian_occupation_of_East_Timor"
       ]
     }
   ],
   "image": {
-    "file": "Copyrightpirates.jpg",
-    "artist": "Columbia Copyright Office",
+    "file": "Galileo_Deployment_(high_res).jpg",
+    "artist": "NASA/Lockheed Martin/IMAX Systems",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Copyrightpirates.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Galileo_Deployment_(high_res).jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
