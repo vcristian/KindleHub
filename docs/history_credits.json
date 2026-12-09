@@ -1,49 +1,52 @@
 {
-  "date": "2026-12-08T15:12:40.647840+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/08",
+  "date": "2026-12-09T16:51:18.148437+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/09",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1880,
-      "text": "At an assembly of 10,000 Boers, Paul Kruger announced the fulfilment of the decision to restore the government and volksraad of the South African Republic.",
+      "year": 1981,
+      "text": "Mumia Abu-Jamal was arrested for the murder of Philadelphia police officer Daniel Faulkner; his subsequent conviction and death sentence generated controversy in the United States.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Boers",
-        "https://en.wikipedia.org/wiki/Paul_Kruger",
-        "https://en.wikipedia.org/wiki/Volksraad_(South_African_Republic)",
-        "https://en.wikipedia.org/wiki/South_African_Republic"
+        "https://en.wikipedia.org/wiki/Mumia_Abu-Jamal",
+        "https://en.wikipedia.org/wiki/Commonwealth_v._Abu-Jamal"
       ]
     },
     {
-      "year": 2010,
-      "text": "The Japanese experimental spacecraft IKAROS flew by Venus at a distance of 80,800 km (50,200 mi), completing its planned mission to demonstrate solar-sail technology.",
+      "year": 1979,
+      "text": "A World Health Organization commission of scientists certified the global eradication of smallpox, making it the only human infectious disease to date to have been completely eradicated.",
       "sources": [
-        "https://en.wikipedia.org/wiki/IKAROS",
-        "https://en.wikipedia.org/wiki/Solar_sail"
+        "https://en.wikipedia.org/wiki/World_Health_Organization",
+        "https://en.wikipedia.org/wiki/Smallpox",
+        "https://en.wikipedia.org/wiki/Infection",
+        "https://en.wikipedia.org/wiki/Eradication_of_infectious_diseases"
       ]
     },
     {
-      "year": 1980,
-      "text": "English musician John Lennon  was murdered at the entrance of the Dakota, where he resided in New York City.",
+      "year": 1968,
+      "text": "Douglas Engelbart gave what became known as \"The Mother of All Demos\", publicly debuting the computer mouse (pictured), hypertext, and the bit-mapped graphical user interface using the computer system NLS.",
       "sources": [
-        "https://en.wikipedia.org/wiki/John_Lennon",
-        "https://en.wikipedia.org/wiki/Murder_of_John_Lennon",
-        "https://en.wikipedia.org/wiki/The_Dakota"
+        "https://en.wikipedia.org/wiki/Douglas_Engelbart",
+        "https://en.wikipedia.org/wiki/The_Mother_of_All_Demos",
+        "https://en.wikipedia.org/wiki/Computer_mouse",
+        "https://en.wikipedia.org/wiki/Hypertext",
+        "https://en.wikipedia.org/wiki/Graphical_user_interface",
+        "https://en.wikipedia.org/wiki/NLS_(computer_system)"
       ]
     },
     {
-      "year": 2013,
-      "text": "Metallica (pictured) played a concert in Antarctica, becoming the first band to perform on all seven continents.",
+      "year": 2017,
+      "text": "Same-sex marriage in Australia became legal as the Marriage Amendment (Definition and Religious Freedoms) Act 2017 came into effect.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Metallica",
-        "https://en.wikipedia.org/wiki/Freeze_'Em_All"
+        "https://en.wikipedia.org/wiki/Same-sex_marriage_in_Australia",
+        "https://en.wikipedia.org/wiki/Marriage_Amendment_(Definition_and_Religious_Freedoms)_Act_2017"
       ]
     }
   ],
   "image": {
-    "file": "Boerfamily1886.jpg",
-    "artist": "Joseph Rauscher",
+    "file": "Portrait_of_Mumia_Abu-Jamal,_c._1980.jpg",
+    "artist": "Unknown author Unknown author",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Boerfamily1886.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mumia_Abu-Jamal,_c._1980.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
