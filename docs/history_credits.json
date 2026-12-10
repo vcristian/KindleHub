@@ -1,52 +1,47 @@
 {
-  "date": "2026-12-09T16:51:18.148437+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/09",
+  "date": "2026-12-10T18:52:10.065207+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/10",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1981,
-      "text": "Mumia Abu-Jamal was arrested for the murder of Philadelphia police officer Daniel Faulkner; his subsequent conviction and death sentence generated controversy in the United States.",
+      "year": 2021,
+      "text": "A tornado struck an Amazon warehouse in Edwardsville, Illinois, US, during a period of increased holiday demand, killing six sheltering workers.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Mumia_Abu-Jamal",
-        "https://en.wikipedia.org/wiki/Commonwealth_v._Abu-Jamal"
+        "https://en.wikipedia.org/wiki/Edwardsville_Amazon_warehouse_collapse",
+        "https://en.wikipedia.org/wiki/Edwardsville%2C_Illinois"
       ]
     },
     {
-      "year": 1979,
-      "text": "A World Health Organization commission of scientists certified the global eradication of smallpox, making it the only human infectious disease to date to have been completely eradicated.",
+      "year": 1993,
+      "text": "The video game Doom, later considered the \"father\" of the first-person shooter genre, is released.",
       "sources": [
-        "https://en.wikipedia.org/wiki/World_Health_Organization",
-        "https://en.wikipedia.org/wiki/Smallpox",
-        "https://en.wikipedia.org/wiki/Infection",
-        "https://en.wikipedia.org/wiki/Eradication_of_infectious_diseases"
+        "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+        "https://en.wikipedia.org/wiki/First-person_shooter"
       ]
     },
     {
-      "year": 1968,
-      "text": "Douglas Engelbart gave what became known as \"The Mother of All Demos\", publicly debuting the computer mouse (pictured), hypertext, and the bit-mapped graphical user interface using the computer system NLS.",
+      "year": 1992,
+      "text": "Sheikh Zayed bin Sultan Al Nahyan establishes the Marriage Fund in the United Arab Emirates in response to rising wedding prices.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Douglas_Engelbart",
-        "https://en.wikipedia.org/wiki/The_Mother_of_All_Demos",
-        "https://en.wikipedia.org/wiki/Computer_mouse",
-        "https://en.wikipedia.org/wiki/Hypertext",
-        "https://en.wikipedia.org/wiki/Graphical_user_interface",
-        "https://en.wikipedia.org/wiki/NLS_(computer_system)"
+        "https://en.wikipedia.org/wiki/Zayed_bin_Sultan_Al_Nahyan",
+        "https://en.wikipedia.org/wiki/Marriage_in_the_United_Arab_Emirates"
       ]
     },
     {
-      "year": 2017,
-      "text": "Same-sex marriage in Australia became legal as the Marriage Amendment (Definition and Religious Freedoms) Act 2017 came into effect.",
+      "year": 1989,
+      "text": "At the first open pro-democracy demonstration in Mongolia, journalist Tsakhiagiin Elbegdorj announced the formation of the Mongolian Democratic Union, which would be instrumental in ending communist rule four months later.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Same-sex_marriage_in_Australia",
-        "https://en.wikipedia.org/wiki/Marriage_Amendment_(Definition_and_Religious_Freedoms)_Act_2017"
+        "https://en.wikipedia.org/wiki/Tsakhiagiin_Elbegdorj",
+        "https://en.wikipedia.org/wiki/Democratic_Union_Coalition_(1996%E2%80%932000)",
+        "https://en.wikipedia.org/wiki/Mongolian_Revolution_of_1990"
       ]
     }
   ],
   "image": {
-    "file": "Portrait_of_Mumia_Abu-Jamal,_c._1980.jpg",
-    "artist": "Unknown author Unknown author",
+    "file": "Downtown_Edwardsville_Illinois.jpg",
+    "artist": "Illinois2011 (Tyler Warren)",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mumia_Abu-Jamal,_c._1980.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Downtown_Edwardsville_Illinois.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
