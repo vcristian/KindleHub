@@ -1,51 +1,43 @@
 {
-  "date": "2026-12-11T20:11:16.133897+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/11",
+  "date": "2026-12-12T18:53:27.711406+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/12",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 2008,
-      "text": "American stockbroker Bernie Madoff was arrested and charged with securities fraud in a $64.8 billion Ponzi scheme, the largest in history.",
+      "year": 2012,
+      "text": "North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Bernie_Madoff",
-        "https://en.wikipedia.org/wiki/Securities_fraud",
-        "https://en.wikipedia.org/wiki/Ponzi_scheme"
+        "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2"
       ]
     },
     {
-      "year": 1972,
-      "text": "Apollo 17 (Lunar Roving Vehicle pictured), the last Apollo mission, landed on the Moon.",
+      "year": 1988,
+      "text": "Three trains collided near Clapham Junction railway station in London, killing 35 people and injuring 484 others.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Apollo_17",
-        "https://en.wikipedia.org/wiki/Lunar_Roving_Vehicle",
-        "https://en.wikipedia.org/wiki/Apollo_program",
-        "https://en.wikipedia.org/wiki/Moon"
+        "https://en.wikipedia.org/wiki/Clapham_Junction_rail_crash",
+        "https://en.wikipedia.org/wiki/Clapham_Junction_railway_station"
       ]
     },
     {
-      "year": 2024,
-      "text": "Urfan Sharif and Beinash Batool were found guilty of the murder of Sara Sharif, and were sentenced to life imprisonment.",
+      "year": 1979,
+      "text": "A magnitude-8.2 earthquake struck just off the shore of Tumaco, Colombia, causing at least 300 deaths, mostly by the resulting tsunami.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Murder_of_Sara_Sharif",
-        "https://en.wikipedia.org/wiki/Life_imprisonment"
+        "https://en.wikipedia.org/wiki/1979_Tumaco_earthquake",
+        "https://en.wikipedia.org/wiki/Tumaco",
+        "https://en.wikipedia.org/wiki/Tsunami"
       ]
     },
     {
-      "year": 2006,
-      "text": "Criticized worldwide as a \"meeting of Holocaust deniers\", the International Conference to Review the Global Vision of the Holocaust opened in Tehran.",
+      "year": 1969,
+      "text": "The Greek junta announced its withdrawal from the Council of Europe after the junta was found guilty of torture and other human-rights violations by the European Commission of Human Rights.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Holocaust_denial",
-        "https://en.wikipedia.org/wiki/International_Conference_to_Review_the_Global_Vision_of_the_Holocaust",
-        "https://en.wikipedia.org/wiki/Tehran"
+        "https://en.wikipedia.org/wiki/Greek_junta",
+        "https://en.wikipedia.org/wiki/Greece_in_the_Council_of_Europe",
+        "https://en.wikipedia.org/wiki/Greek_case",
+        "https://en.wikipedia.org/wiki/European_Commission_of_Human_Rights"
       ]
     }
   ],
-  "image": {
-    "file": "Bernard_Madoff_2009_mug_shot_(3x4_cropped).jpg",
-    "artist": "U.S. Department of Justice",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Bernard_Madoff_2009_mug_shot_(3x4_cropped).jpg",
-    "license_url": ""
-  },
+  "image": null,
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
 }
