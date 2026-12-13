@@ -1,43 +1,50 @@
 {
-  "date": "2026-12-12T18:53:27.711406+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/12",
+  "date": "2026-12-13T17:58:14.032005+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/13",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 2012,
-      "text": "North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.",
+      "year": 1989,
+      "text": "The Troubles: The Provisional Irish Republican Army engaged in a fierce firefight with the King's Own Scottish Borderers at a vehicle checkpoint complex in County Fermanagh, Northern Ireland.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2"
+        "https://en.wikipedia.org/wiki/The_Troubles",
+        "https://en.wikipedia.org/wiki/Provisional_Irish_Republican_Army",
+        "https://en.wikipedia.org/wiki/Attack_on_Derryard_checkpoint",
+        "https://en.wikipedia.org/wiki/King's_Own_Scottish_Borderers",
+        "https://en.wikipedia.org/wiki/County_Fermanagh"
       ]
     },
     {
-      "year": 1988,
-      "text": "Three trains collided near Clapham Junction railway station in London, killing 35 people and injuring 484 others.",
+      "year": 2013,
+      "text": "Beyoncé (pictured) released her fifth studio album without any prior announcement or promotion; it sold 2.3 million copies before the end of the year.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Clapham_Junction_rail_crash",
-        "https://en.wikipedia.org/wiki/Clapham_Junction_railway_station"
+        "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
+        "https://en.wikipedia.org/wiki/Beyonc%C3%A9_(album)"
       ]
     },
     {
-      "year": 1979,
-      "text": "A magnitude-8.2 earthquake struck just off the shore of Tumaco, Colombia, causing at least 300 deaths, mostly by the resulting tsunami.",
+      "year": 2011,
+      "text": "A man threw grenades and fired a rifle at crowds in Liège, Belgium, causing 6 deaths and injuring more than 120 others, before killing himself.",
       "sources": [
-        "https://en.wikipedia.org/wiki/1979_Tumaco_earthquake",
-        "https://en.wikipedia.org/wiki/Tumaco",
-        "https://en.wikipedia.org/wiki/Tsunami"
+        "https://en.wikipedia.org/wiki/2011_Li%C3%A8ge_attack",
+        "https://en.wikipedia.org/wiki/Li%C3%A8ge"
       ]
     },
     {
-      "year": 1969,
-      "text": "The Greek junta announced its withdrawal from the Council of Europe after the junta was found guilty of torture and other human-rights violations by the European Commission of Human Rights.",
+      "year": 1981,
+      "text": "Polish prime minister Wojciech Jaruzelski (pictured) declared martial law.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Greek_junta",
-        "https://en.wikipedia.org/wiki/Greece_in_the_Council_of_Europe",
-        "https://en.wikipedia.org/wiki/Greek_case",
-        "https://en.wikipedia.org/wiki/European_Commission_of_Human_Rights"
+        "https://en.wikipedia.org/wiki/Wojciech_Jaruzelski",
+        "https://en.wikipedia.org/wiki/Martial_law_in_Poland"
       ]
     }
   ],
-  "image": null,
+  "image": {
+    "file": "Ferm_arms.png",
+    "artist": "Lozleader",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferm_arms.png",
+    "license_url": ""
+  },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
 }
