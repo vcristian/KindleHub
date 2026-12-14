@@ -1,49 +1,51 @@
 {
-  "date": "2026-12-13T17:58:14.032005+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/13",
+  "date": "2026-12-14T19:24:51.155225+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/14",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1989,
-      "text": "The Troubles: The Provisional Irish Republican Army engaged in a fierce firefight with the King's Own Scottish Borderers at a vehicle checkpoint complex in County Fermanagh, Northern Ireland.",
+      "year": 1948,
+      "text": "American physicists Thomas T. Goldsmith Jr. and Estle Ray Mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.",
       "sources": [
-        "https://en.wikipedia.org/wiki/The_Troubles",
-        "https://en.wikipedia.org/wiki/Provisional_Irish_Republican_Army",
-        "https://en.wikipedia.org/wiki/Attack_on_Derryard_checkpoint",
-        "https://en.wikipedia.org/wiki/King's_Own_Scottish_Borderers",
-        "https://en.wikipedia.org/wiki/County_Fermanagh"
+        "https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr.",
+        "https://en.wikipedia.org/wiki/Cathode-ray_tube_amusement_device",
+        "https://en.wikipedia.org/wiki/Electronic_game"
       ]
     },
     {
-      "year": 2013,
-      "text": "Beyoncé (pictured) released her fifth studio album without any prior announcement or promotion; it sold 2.3 million copies before the end of the year.",
+      "year": 1972,
+      "text": "Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
-        "https://en.wikipedia.org/wiki/Beyonc%C3%A9_(album)"
+        "https://en.wikipedia.org/wiki/Extravehicular_activity",
+        "https://en.wikipedia.org/wiki/Apollo_17",
+        "https://en.wikipedia.org/wiki/Gene_Cernan",
+        "https://en.wikipedia.org/wiki/List_of_Apollo_astronauts"
       ]
     },
     {
-      "year": 2011,
-      "text": "A man threw grenades and fired a rifle at crowds in Liège, Belgium, causing 6 deaths and injuring more than 120 others, before killing himself.",
+      "year": 2025,
+      "text": "Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence.",
       "sources": [
-        "https://en.wikipedia.org/wiki/2011_Li%C3%A8ge_attack",
-        "https://en.wikipedia.org/wiki/Li%C3%A8ge"
+        "https://en.wikipedia.org/wiki/Rob_Reiner",
+        "https://en.wikipedia.org/wiki/Michele_Singer_Reiner",
+        "https://en.wikipedia.org/wiki/Killing_of_Rob_and_Michele_Reiner",
+        "https://en.wikipedia.org/wiki/Brentwood%2C_Los_Angeles"
       ]
     },
     {
-      "year": 1981,
-      "text": "Polish prime minister Wojciech Jaruzelski (pictured) declared martial law.",
+      "year": 1911,
+      "text": "Norwegian explorer Roald Amundsen and his team (pictured) became the first people to reach the South Pole.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Wojciech_Jaruzelski",
-        "https://en.wikipedia.org/wiki/Martial_law_in_Poland"
+        "https://en.wikipedia.org/wiki/Roald_Amundsen",
+        "https://en.wikipedia.org/wiki/Amundsen's_South_Pole_expedition"
       ]
     }
   ],
   "image": {
-    "file": "Ferm_arms.png",
-    "artist": "Lozleader",
+    "file": "Thomas_Toliver_Goldsmith_Jr._1931.jpg",
+    "artist": "Furman University",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Ferm_arms.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Toliver_Goldsmith_Jr._1931.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
