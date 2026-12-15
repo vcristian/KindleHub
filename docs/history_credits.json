@@ -1,51 +1,53 @@
 {
-  "date": "2026-12-14T19:24:51.155225+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/14",
+  "date": "2026-12-15T23:40:36.850880+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/15",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1948,
-      "text": "American physicists Thomas T. Goldsmith Jr. and Estle Ray Mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.",
+      "year": 1939,
+      "text": "The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer Prize–winning novel of the same name, premiered in Atlanta, Georgia.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr.",
-        "https://en.wikipedia.org/wiki/Cathode-ray_tube_amusement_device",
-        "https://en.wikipedia.org/wiki/Electronic_game"
+        "https://en.wikipedia.org/wiki/Epic_film",
+        "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)",
+        "https://en.wikipedia.org/wiki/Margaret_Mitchell",
+        "https://en.wikipedia.org/wiki/Pulitzer_Prize_for_Fiction",
+        "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(novel)",
+        "https://en.wikipedia.org/wiki/Atlanta"
       ]
     },
     {
-      "year": 1972,
-      "text": "Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.",
+      "year": 1970,
+      "text": "The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Extravehicular_activity",
-        "https://en.wikipedia.org/wiki/Apollo_17",
-        "https://en.wikipedia.org/wiki/Gene_Cernan",
-        "https://en.wikipedia.org/wiki/List_of_Apollo_astronauts"
+        "https://en.wikipedia.org/wiki/Venera_7",
+        "https://en.wikipedia.org/wiki/List_of_landings_on_extraterrestrial_bodies"
       ]
     },
     {
-      "year": 2025,
-      "text": "Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence.",
+      "year": 1796,
+      "text": "War of the First Coalition: The French navy launched an expedition to Ireland to assist the Society of United Irishmen in a rebellion against the British.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Rob_Reiner",
-        "https://en.wikipedia.org/wiki/Michele_Singer_Reiner",
-        "https://en.wikipedia.org/wiki/Killing_of_Rob_and_Michele_Reiner",
-        "https://en.wikipedia.org/wiki/Brentwood%2C_Los_Angeles"
+        "https://en.wikipedia.org/wiki/War_of_the_First_Coalition",
+        "https://en.wikipedia.org/wiki/French_expedition_to_Ireland_(1796)",
+        "https://en.wikipedia.org/wiki/Society_of_United_Irishmen"
       ]
     },
     {
-      "year": 1911,
-      "text": "Norwegian explorer Roald Amundsen and his team (pictured) became the first people to reach the South Pole.",
+      "year": 2019,
+      "text": "Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Roald_Amundsen",
-        "https://en.wikipedia.org/wiki/Amundsen's_South_Pole_expedition"
+        "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests",
+        "https://en.wikipedia.org/wiki/Shaheen_Bagh_protest",
+        "https://en.wikipedia.org/wiki/Delhi",
+        "https://en.wikipedia.org/wiki/Citizenship_(Amendment)_Act%2C_2019"
       ]
     }
   ],
   "image": {
-    "file": "Thomas_Toliver_Goldsmith_Jr._1931.jpg",
-    "artist": "Furman University",
+    "file": "Cabiria_poster.jpg",
+    "artist": "",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Toliver_Goldsmith_Jr._1931.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cabiria_poster.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
