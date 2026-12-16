@@ -1,53 +1,49 @@
 {
-  "date": "2026-12-15T23:40:36.850880+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/15",
+  "date": "2026-12-16T15:28:33.524153+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/16",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1939,
-      "text": "The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer Prize–winning novel of the same name, premiered in Atlanta, Georgia.",
+      "year": 1938,
+      "text": "Adolf Hitler instituted the Cross of Honour of the German Mother, an order of merit for German mothers with at least four children.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Epic_film",
-        "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)",
-        "https://en.wikipedia.org/wiki/Margaret_Mitchell",
-        "https://en.wikipedia.org/wiki/Pulitzer_Prize_for_Fiction",
-        "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(novel)",
-        "https://en.wikipedia.org/wiki/Atlanta"
+        "https://en.wikipedia.org/wiki/Adolf_Hitler",
+        "https://en.wikipedia.org/wiki/Cross_of_Honour_of_the_German_Mother",
+        "https://en.wikipedia.org/wiki/Order_of_merit"
       ]
     },
     {
-      "year": 1970,
-      "text": "The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.",
+      "year": 2014,
+      "text": "A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Venera_7",
-        "https://en.wikipedia.org/wiki/List_of_landings_on_extraterrestrial_bodies"
+        "https://en.wikipedia.org/wiki/Lindt_Cafe_siege",
+        "https://en.wikipedia.org/wiki/Lindt",
+        "https://en.wikipedia.org/wiki/Martin_Place"
       ]
     },
     {
-      "year": 1796,
-      "text": "War of the First Coalition: The French navy launched an expedition to Ireland to assist the Society of United Irishmen in a rebellion against the British.",
+      "year": 2012,
+      "text": "A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.",
       "sources": [
-        "https://en.wikipedia.org/wiki/War_of_the_First_Coalition",
-        "https://en.wikipedia.org/wiki/French_expedition_to_Ireland_(1796)",
-        "https://en.wikipedia.org/wiki/Society_of_United_Irishmen"
+        "https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder",
+        "https://en.wikipedia.org/wiki/Delhi"
       ]
     },
     {
-      "year": 2019,
-      "text": "Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.",
+      "year": 2011,
+      "text": "Striking oil workers and protesters clashed with police before planned Independence Day celebrations in Zhanaozen, Kazakhstan, leading to at least 14 deaths and dozens of injuries.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests",
-        "https://en.wikipedia.org/wiki/Shaheen_Bagh_protest",
-        "https://en.wikipedia.org/wiki/Delhi",
-        "https://en.wikipedia.org/wiki/Citizenship_(Amendment)_Act%2C_2019"
+        "https://en.wikipedia.org/wiki/Zhanaozen_massacre",
+        "https://en.wikipedia.org/wiki/Independence_Day_(Kazakhstan)",
+        "https://en.wikipedia.org/wiki/Zhanaozen"
       ]
     }
   ],
   "image": {
-    "file": "Cabiria_poster.jpg",
-    "artist": "",
+    "file": "Deutsches_Reich_Mother's_Cross_of_Honour.jpg",
+    "artist": "Deutsches Reich government, design by architect and sculptor: Franz Berberich, design and introduction date 16. December 1938 as per statutory legislation of the Deutsches Reich (Imperial-(Reichs) Law Gazette (RGBl) Part I, 1938, No. 224, Page 1923)",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Cabiria_poster.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Deutsches_Reich_Mother%27s_Cross_of_Honour.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
