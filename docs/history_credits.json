@@ -1,49 +1,50 @@
 {
-  "date": "2026-12-16T15:28:33.524153+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/16",
+  "date": "2026-12-17T10:26:38.002781+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/17",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1938,
-      "text": "Adolf Hitler instituted the Cross of Honour of the German Mother, an order of merit for German mothers with at least four children.",
+      "year": 1990,
+      "text": "American gay rights activist William E. Woods brought three same-sex couples to fill out marriage licenses in Honolulu.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Adolf_Hitler",
-        "https://en.wikipedia.org/wiki/Cross_of_Honour_of_the_German_Mother",
-        "https://en.wikipedia.org/wiki/Order_of_merit"
+        "https://en.wikipedia.org/wiki/LGBTQ_movements",
+        "https://en.wikipedia.org/wiki/William_E._Woods",
+        "https://en.wikipedia.org/wiki/Same-sex_relationship",
+        "https://en.wikipedia.org/wiki/Marriage_license"
       ]
     },
     {
-      "year": 2014,
-      "text": "A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.",
+      "year": 2021,
+      "text": "a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Lindt_Cafe_siege",
-        "https://en.wikipedia.org/wiki/Lindt",
-        "https://en.wikipedia.org/wiki/Martin_Place"
+        "https://en.wikipedia.org/wiki/2021_Osaka_building_fire"
       ]
     },
     {
-      "year": 2012,
-      "text": "A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.",
+      "year": 2016,
+      "text": "The first victims of a mass methanol poisoning, which eventually killed more than 70 people in Irkutsk, Russia, began arriving at hospitals.",
       "sources": [
-        "https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder",
-        "https://en.wikipedia.org/wiki/Delhi"
+        "https://en.wikipedia.org/wiki/2016_Irkutsk_mass_methanol_poisoning",
+        "https://en.wikipedia.org/wiki/Irkutsk"
       ]
     },
     {
-      "year": 2011,
-      "text": "Striking oil workers and protesters clashed with police before planned Independence Day celebrations in Zhanaozen, Kazakhstan, leading to at least 14 deaths and dozens of injuries.",
+      "year": 2010,
+      "text": "Arab Spring: Mohamed Bouazizi, a street vendor in Sidi Bouzid, set himself on fire in protest against police harassment, triggering the Tunisian revolution.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Zhanaozen_massacre",
-        "https://en.wikipedia.org/wiki/Independence_Day_(Kazakhstan)",
-        "https://en.wikipedia.org/wiki/Zhanaozen"
+        "https://en.wikipedia.org/wiki/Arab_Spring",
+        "https://en.wikipedia.org/wiki/Mohamed_Bouazizi",
+        "https://en.wikipedia.org/wiki/Sidi_Bouzid",
+        "https://en.wikipedia.org/wiki/Self-immolation",
+        "https://en.wikipedia.org/wiki/Tunisian_revolution"
       ]
     }
   ],
   "image": {
-    "file": "Deutsches_Reich_Mother's_Cross_of_Honour.jpg",
-    "artist": "Deutsches Reich government, design by architect and sculptor: Franz Berberich, design and introduction date 16. December 1938 as per statutory legislation of the Deutsches Reich (Imperial-(Reichs) Law Gazette (RGBl) Part I, 1938, No. 224, Page 1923)",
+    "file": "William_Woods_1974.png",
+    "artist": "Unknown author Unknown author",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Deutsches_Reich_Mother%27s_Cross_of_Honour.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:William_Woods_1974.png",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
