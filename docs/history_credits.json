@@ -1,50 +1,51 @@
 {
-  "date": "2026-12-17T10:26:38.002781+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/17",
+  "date": "2026-12-18T10:14:28.819391+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/18",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1990,
-      "text": "American gay rights activist William E. Woods brought three same-sex couples to fill out marriage licenses in Honolulu.",
+      "year": 1966,
+      "text": "Epimetheus (pictured), one of the moons of Saturn, was discovered, but was mistaken for Janus; it took twelve years to determine that they are two distinct objects sharing the same orbit.",
       "sources": [
-        "https://en.wikipedia.org/wiki/LGBTQ_movements",
-        "https://en.wikipedia.org/wiki/William_E._Woods",
-        "https://en.wikipedia.org/wiki/Same-sex_relationship",
-        "https://en.wikipedia.org/wiki/Marriage_license"
+        "https://en.wikipedia.org/wiki/Epimetheus_(moon)",
+        "https://en.wikipedia.org/wiki/Moons_of_Saturn",
+        "https://en.wikipedia.org/wiki/Janus_(moon)",
+        "https://en.wikipedia.org/wiki/Orbit"
       ]
     },
     {
-      "year": 2021,
-      "text": "a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.",
+      "year": 1969,
+      "text": "On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.",
       "sources": [
-        "https://en.wikipedia.org/wiki/2021_Osaka_building_fire"
+        "https://en.wikipedia.org/wiki/On_Her_Majesty's_Secret_Service_(film)",
+        "https://en.wikipedia.org/wiki/List_of_James_Bond_films",
+        "https://en.wikipedia.org/wiki/George_Lazenby",
+        "https://en.wikipedia.org/wiki/Odeon_Luxe_Leicester_Square"
       ]
     },
     {
-      "year": 2016,
-      "text": "The first victims of a mass methanol poisoning, which eventually killed more than 70 people in Irkutsk, Russia, began arriving at hospitals.",
+      "year": 1913,
+      "text": "The Jew's Christmas, the first American film to include a rabbi as a character, was released.",
       "sources": [
-        "https://en.wikipedia.org/wiki/2016_Irkutsk_mass_methanol_poisoning",
-        "https://en.wikipedia.org/wiki/Irkutsk"
+        "https://en.wikipedia.org/wiki/The_Jew's_Christmas",
+        "https://en.wikipedia.org/wiki/Rabbi"
       ]
     },
     {
-      "year": 2010,
-      "text": "Arab Spring: Mohamed Bouazizi, a street vendor in Sidi Bouzid, set himself on fire in protest against police harassment, triggering the Tunisian revolution.",
+      "year": 2017,
+      "text": "An Amtrak Cascades passenger train derailed near DuPont, Washington, killing three people and injuring sixty-five others.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Arab_Spring",
-        "https://en.wikipedia.org/wiki/Mohamed_Bouazizi",
-        "https://en.wikipedia.org/wiki/Sidi_Bouzid",
-        "https://en.wikipedia.org/wiki/Self-immolation",
-        "https://en.wikipedia.org/wiki/Tunisian_revolution"
+        "https://en.wikipedia.org/wiki/Amtrak_Cascades",
+        "https://en.wikipedia.org/wiki/2017_Washington_train_derailment",
+        "https://en.wikipedia.org/wiki/DuPont%2C_Washington"
       ]
     }
   ],
   "image": {
-    "file": "William_Woods_1974.png",
-    "artist": "Unknown author Unknown author",
+    "file": "PIA09813_Epimetheus_S._polar_region.jpg",
+    "artist": "NASA/JPL/Space Science Institute",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:William_Woods_1974.png",
+    "source": "https://commons.wikimedia.org/wiki/File:PIA09813_Epimetheus_S._polar_region.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
