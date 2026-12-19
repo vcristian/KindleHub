@@ -1,51 +1,46 @@
 {
-  "date": "2026-12-18T10:14:28.819391+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/18",
+  "date": "2026-12-19T09:53:51.437602+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/19",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1966,
-      "text": "Epimetheus (pictured), one of the moons of Saturn, was discovered, but was mistaken for Janus; it took twelve years to determine that they are two distinct objects sharing the same orbit.",
+      "year": 1997,
+      "text": "SilkAir Flight 185 crashed into the Musi River in Indonesia, killing 104 people.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Epimetheus_(moon)",
-        "https://en.wikipedia.org/wiki/Moons_of_Saturn",
-        "https://en.wikipedia.org/wiki/Janus_(moon)",
-        "https://en.wikipedia.org/wiki/Orbit"
+        "https://en.wikipedia.org/wiki/SilkAir_Flight_185",
+        "https://en.wikipedia.org/wiki/Musi_River_(Indonesia)"
       ]
     },
     {
-      "year": 1969,
-      "text": "On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.",
+      "year": 2013,
+      "text": "The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.",
       "sources": [
-        "https://en.wikipedia.org/wiki/On_Her_Majesty's_Secret_Service_(film)",
-        "https://en.wikipedia.org/wiki/List_of_James_Bond_films",
-        "https://en.wikipedia.org/wiki/George_Lazenby",
-        "https://en.wikipedia.org/wiki/Odeon_Luxe_Leicester_Square"
+        "https://en.wikipedia.org/wiki/European_Space_Agency",
+        "https://en.wikipedia.org/wiki/Gaia_(spacecraft)",
+        "https://en.wikipedia.org/wiki/Star_catalogue"
       ]
     },
     {
-      "year": 1913,
-      "text": "The Jew's Christmas, the first American film to include a rabbi as a character, was released.",
+      "year": 1997,
+      "text": "Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States.",
       "sources": [
-        "https://en.wikipedia.org/wiki/The_Jew's_Christmas",
-        "https://en.wikipedia.org/wiki/Rabbi"
+        "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+        "https://en.wikipedia.org/wiki/List_of_highest-grossing_films"
       ]
     },
     {
-      "year": 2017,
-      "text": "An Amtrak Cascades passenger train derailed near DuPont, Washington, killing three people and injuring sixty-five others.",
+      "year": 1985,
+      "text": "Aeroflot Flight 101/435 was hijacked by its co-pilot; it landed in a cow pasture in China, where he was apprehended.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Amtrak_Cascades",
-        "https://en.wikipedia.org/wiki/2017_Washington_train_derailment",
-        "https://en.wikipedia.org/wiki/DuPont%2C_Washington"
+        "https://en.wikipedia.org/wiki/Aeroflot_Flight_101%2F435"
       ]
     }
   ],
   "image": {
-    "file": "PIA09813_Epimetheus_S._polar_region.jpg",
-    "artist": "NASA/JPL/Space Science Institute",
+    "file": "Recovered_wreckage_of_SilkAir_flight_MI185_(9V-TRF).jpg",
+    "artist": "National Transportation Safety Committee (NTSC)",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:PIA09813_Epimetheus_S._polar_region.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Recovered_wreckage_of_SilkAir_flight_MI185_(9V-TRF).jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
