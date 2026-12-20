@@ -1,46 +1,49 @@
 {
-  "date": "2026-12-19T09:53:51.437602+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/19",
+  "date": "2026-12-20T10:08:59.163797+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/20",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1997,
-      "text": "SilkAir Flight 185 crashed into the Musi River in Indonesia, killing 104 people.",
+      "year": 2007,
+      "text": "Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.",
       "sources": [
-        "https://en.wikipedia.org/wiki/SilkAir_Flight_185",
-        "https://en.wikipedia.org/wiki/Musi_River_(Indonesia)"
+        "https://en.wikipedia.org/wiki/Pablo_Picasso",
+        "https://en.wikipedia.org/wiki/Portrait_of_Suzanne_Bloch",
+        "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_Museum_of_Art"
       ]
     },
     {
-      "year": 2013,
-      "text": "The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.",
+      "year": 1984,
+      "text": "Twelve-year-old Jonelle Matthews disappeared from her home in Greeley, Colorado; her body was not discovered until 2019.",
       "sources": [
-        "https://en.wikipedia.org/wiki/European_Space_Agency",
-        "https://en.wikipedia.org/wiki/Gaia_(spacecraft)",
-        "https://en.wikipedia.org/wiki/Star_catalogue"
+        "https://en.wikipedia.org/wiki/Murder_of_Jonelle_Matthews",
+        "https://en.wikipedia.org/wiki/Greeley%2C_Colorado"
       ]
     },
     {
-      "year": 1997,
-      "text": "Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States.",
+      "year": 2004,
+      "text": "£26.5 million in cash was stolen from the headquarters of Northern Bank in Belfast, Northern Ireland, in one of the largest bank robberies in British history.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
-        "https://en.wikipedia.org/wiki/List_of_highest-grossing_films"
+        "https://en.wikipedia.org/wiki/Northern_Bank_robbery",
+        "https://en.wikipedia.org/wiki/Danske_Bank_(Northern_Ireland)",
+        "https://en.wikipedia.org/wiki/Belfast",
+        "https://en.wikipedia.org/wiki/List_of_heists_in_the_United_Kingdom"
       ]
     },
     {
-      "year": 1985,
-      "text": "Aeroflot Flight 101/435 was hijacked by its co-pilot; it landed in a cow pasture in China, where he was apprehended.",
+      "year": 1999,
+      "text": "Portugal transferred the sovereignty over Macau, which it had administered since the mid–16th century, to China.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Aeroflot_Flight_101%2F435"
+        "https://en.wikipedia.org/wiki/Handover_of_Macau",
+        "https://en.wikipedia.org/wiki/Macau"
       ]
     }
   ],
   "image": {
-    "file": "Recovered_wreckage_of_SilkAir_flight_MI185_(9V-TRF).jpg",
-    "artist": "National Transportation Safety Committee (NTSC)",
+    "file": "Pablo_picasso_1.jpg",
+    "artist": "Argentina . Revista Vea y Lea",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Recovered_wreckage_of_SilkAir_flight_MI185_(9V-TRF).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pablo_picasso_1.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
