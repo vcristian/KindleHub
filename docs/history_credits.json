@@ -1,50 +1,48 @@
 {
-  "date": "2026-12-21T10:52:07.151553+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/21",
+  "date": "2026-12-22T10:52:48.423240+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/22",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1934,
-      "text": "Lieutenant Kijé, the first film composition by Sergei Prokofiev (pictured), premiered.",
+      "year": 2018,
+      "text": "A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Lieutenant_Kij%C3%A9_(Prokofiev)",
-        "https://en.wikipedia.org/wiki/Sergei_Prokofiev"
+        "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami",
+        "https://en.wikipedia.org/wiki/Anak_Krakatoa"
       ]
     },
     {
-      "year": 1968,
-      "text": "Apollo 8 launched from Kennedy Space Center in Florida on a trajectory to the Moon; its crew (pictured) became the first humans to visit another celestial body.",
+      "year": 2014,
+      "text": "The United States Copyright Office stated that works lacking human authorship, such as a photograph taken by a monkey, could not be registered for copyright in the United States.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Apollo_8",
-        "https://en.wikipedia.org/wiki/Kennedy_Space_Center",
-        "https://en.wikipedia.org/wiki/Moon"
+        "https://en.wikipedia.org/wiki/United_States_Copyright_Office",
+        "https://en.wikipedia.org/wiki/Monkey_selfie_copyright_dispute"
       ]
     },
     {
-      "year": 1937,
-      "text": "Snow White and the Seven Dwarfs, the first full-length cel-animated feature in film history, premiered at the Carthay Circle Theatre in Los Angeles.",
+      "year": 2010,
+      "text": "The United States repealed its \"don't ask, don't tell\" policy on gay, lesbian and bisexual people in the military (signing pictured).",
       "sources": [
-        "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(film)",
-        "https://en.wikipedia.org/wiki/Cel",
-        "https://en.wikipedia.org/wiki/Carthay_Circle_Theatre"
+        "https://en.wikipedia.org/wiki/Don't_Ask%2C_Don't_Tell_Repeal_Act_of_2010",
+        "https://en.wikipedia.org/wiki/Don't_ask%2C_don't_tell"
       ]
     },
     {
-      "year": 1872,
-      "text": "HMS Challenger departed Portsmouth on a scientific expedition that laid the foundations of oceanography.",
+      "year": 2008,
+      "text": "A dike ruptured at a waste containment area for a coal-fired power plant in Kingston, Tennessee, releasing 1.1 billion gallons (4.2 million m3) of coal fly ash slurry in the largest industrial spill in US history.",
       "sources": [
-        "https://en.wikipedia.org/wiki/HMS_Challenger_(1858)",
-        "https://en.wikipedia.org/wiki/Portsmouth",
-        "https://en.wikipedia.org/wiki/Challenger_expedition",
-        "https://en.wikipedia.org/wiki/Oceanography"
+        "https://en.wikipedia.org/wiki/Kingston_Fossil_Plant_coal_fly_ash_slurry_spill",
+        "https://en.wikipedia.org/wiki/Kingston_Fossil_Plant",
+        "https://en.wikipedia.org/wiki/Kingston%2C_Tennessee",
+        "https://en.wikipedia.org/wiki/Slurry"
       ]
     }
   ],
   "image": {
-    "file": "Kije1934.jpg",
-    "artist": "Izrail Bograd (1899–1938)",
+    "file": "Sunda_strait_tsunami.jpg",
+    "artist": "Indonesian National Armed Forces",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Kije1934.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunda_strait_tsunami.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
