@@ -1,42 +1,56 @@
 {
-  "date": "2026-12-23T10:46:34.786115+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/23",
+  "date": "2026-12-24T10:50:49.841006+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/24",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1997,
-      "text": "The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.",
+      "year": 1953,
+      "text": "A railway bridge at Tangiwai on New Zealand's North Island was damaged by a lahar and collapsed beneath a passenger train (wreckage pictured), killing 151 people.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Pioneer_Helmet",
-        "https://en.wikipedia.org/wiki/Anglo-Saxons"
+        "https://en.wikipedia.org/wiki/North_Island",
+        "https://en.wikipedia.org/wiki/Lahar",
+        "https://en.wikipedia.org/wiki/Tangiwai_disaster"
       ]
     },
     {
-      "year": 2008,
-      "text": "The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.",
+      "year": 1968,
+      "text": "Apollo 8, with the astronauts Jim Lovell, William Anders and Frank Borman on board, became the first human spaceflight to reach and orbit the Moon (Earthrise pictured).",
       "sources": [
-        "https://en.wikipedia.org/wiki/Republic_of_Guinea_Armed_Forces",
-        "https://en.wikipedia.org/wiki/2008_Guinean_coup_d'%C3%A9tat"
+        "https://en.wikipedia.org/wiki/Apollo_8",
+        "https://en.wikipedia.org/wiki/Jim_Lovell",
+        "https://en.wikipedia.org/wiki/William_Anders",
+        "https://en.wikipedia.org/wiki/Frank_Borman",
+        "https://en.wikipedia.org/wiki/Human_spaceflight",
+        "https://en.wikipedia.org/wiki/Earthrise"
       ]
     },
     {
-      "year": 1984,
-      "text": "An engine fire caused Aeroflot Flight 3519 to crash shortly after takeoff from Krasnoyarsk, USSR, killing all but one of the 111 people on board.",
+      "year": 1999,
+      "text": "Jihadists linked to al-Qaeda hijacked Indian Airlines Flight 814 to force the release of Islamist figures held in prison in India.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Aeroflot_Flight_3519",
-        "https://en.wikipedia.org/wiki/Krasnoyarsk"
+        "https://en.wikipedia.org/wiki/Jihadism",
+        "https://en.wikipedia.org/wiki/Al-Qaeda",
+        "https://en.wikipedia.org/wiki/Indian_Airlines_Flight_814"
       ]
     },
     {
-      "year": 1888,
-      "text": "Dutch painter Vincent van Gogh (pictured), during a bout of mental illness, severed part of his left ear and gave it to a woman in a brothel in Arles, France.",
+      "year": 1973,
+      "text": "The U.S. Congress granted home rule to Washington, D.C., allowing the residents to elect their own mayor and a city council.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
-        "https://en.wikipedia.org/wiki/Mental_disorder",
-        "https://en.wikipedia.org/wiki/Arles"
+        "https://en.wikipedia.org/wiki/United_States_Congress",
+        "https://en.wikipedia.org/wiki/District_of_Columbia_home_rule",
+        "https://en.wikipedia.org/wiki/Washington%2C_D.C.",
+        "https://en.wikipedia.org/wiki/List_of_mayors_of_Washington%2C_D.C.",
+        "https://en.wikipedia.org/wiki/Council_of_the_District_of_Columbia"
       ]
     }
   ],
-  "image": null,
+  "image": {
+    "file": "Hot_lahar_at_Santiaguito.jpg",
+    "artist": "USGS geologist Jeff Marso",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Hot_lahar_at_Santiaguito.jpg",
+    "license_url": ""
+  },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
 }
