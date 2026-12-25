@@ -1,55 +1,53 @@
 {
-  "date": "2026-12-24T10:50:49.841006+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/24",
+  "date": "2026-12-25T10:59:29.048604+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/25",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1953,
-      "text": "A railway bridge at Tangiwai on New Zealand's North Island was damaged by a lahar and collapsed beneath a passenger train (wreckage pictured), killing 151 people.",
+      "year": 1990,
+      "text": "British computer programmer Tim Berners-Lee introduced WorldWideWeb, the world's first web browser and WYSIWYG HTML editor.",
       "sources": [
-        "https://en.wikipedia.org/wiki/North_Island",
-        "https://en.wikipedia.org/wiki/Lahar",
-        "https://en.wikipedia.org/wiki/Tangiwai_disaster"
+        "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+        "https://en.wikipedia.org/wiki/WorldWideWeb",
+        "https://en.wikipedia.org/wiki/Web_browser",
+        "https://en.wikipedia.org/wiki/WYSIWYG"
       ]
     },
     {
-      "year": 1968,
-      "text": "Apollo 8, with the astronauts Jim Lovell, William Anders and Frank Borman on board, became the first human spaceflight to reach and orbit the Moon (Earthrise pictured).",
+      "year": 2000,
+      "text": "Russian president Vladimir Putin signed into law a bill officially adopting a new national anthem, with music by Alexander Vasilyevich Alexandrov originally composed for the anthem of the Soviet Union.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Apollo_8",
-        "https://en.wikipedia.org/wiki/Jim_Lovell",
-        "https://en.wikipedia.org/wiki/William_Anders",
-        "https://en.wikipedia.org/wiki/Frank_Borman",
-        "https://en.wikipedia.org/wiki/Human_spaceflight",
-        "https://en.wikipedia.org/wiki/Earthrise"
+        "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "https://en.wikipedia.org/wiki/National_anthem_of_Russia",
+        "https://en.wikipedia.org/wiki/Alexander_Vasilyevich_Alexandrov",
+        "https://en.wikipedia.org/wiki/State_Anthem_of_the_Soviet_Union"
       ]
     },
     {
-      "year": 1999,
-      "text": "Jihadists linked to al-Qaeda hijacked Indian Airlines Flight 814 to force the release of Islamist figures held in prison in India.",
+      "year": 2024,
+      "text": "After the loss of aircraft systems, Azerbaijan Airlines Flight 8243 crashed near Aktau International Airport while attempting to perform an emergency landing after being hit by a Russian defense missile.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Jihadism",
-        "https://en.wikipedia.org/wiki/Al-Qaeda",
-        "https://en.wikipedia.org/wiki/Indian_Airlines_Flight_814"
+        "https://en.wikipedia.org/wiki/Aircraft_systems",
+        "https://en.wikipedia.org/wiki/Azerbaijan_Airlines_Flight_8243",
+        "https://en.wikipedia.org/wiki/Aktau_International_Airport"
       ]
     },
     {
-      "year": 1973,
-      "text": "The U.S. Congress granted home rule to Washington, D.C., allowing the residents to elect their own mayor and a city council.",
+      "year": 2016,
+      "text": "A Tupolev Tu-154 of the Russian Ministry of Defence crashed into the Black Sea shortly after taking off from Sochi International Airport, killing all 92 people on board.",
       "sources": [
-        "https://en.wikipedia.org/wiki/United_States_Congress",
-        "https://en.wikipedia.org/wiki/District_of_Columbia_home_rule",
-        "https://en.wikipedia.org/wiki/Washington%2C_D.C.",
-        "https://en.wikipedia.org/wiki/List_of_mayors_of_Washington%2C_D.C.",
-        "https://en.wikipedia.org/wiki/Council_of_the_District_of_Columbia"
+        "https://en.wikipedia.org/wiki/Tupolev_Tu-154",
+        "https://en.wikipedia.org/wiki/Ministry_of_Defence_(Russia)",
+        "https://en.wikipedia.org/wiki/2016_Russian_Defence_Ministry_Tupolev_Tu-154_crash",
+        "https://en.wikipedia.org/wiki/Sochi_International_Airport"
       ]
     }
   ],
   "image": {
-    "file": "Hot_lahar_at_Santiaguito.jpg",
-    "artist": "USGS geologist Jeff Marso",
+    "file": "WorldWideWeb_Icon.png",
+    "artist": "This file was made by User:Sven Translation If this image contains text, it can be translated easily into your language. If you need help, contact me Flexible licenses If you want to use this picture with another license than stated below, contact me Contact the author If you need a really fast answer, mail me . If you need only a fast answer, write me here .",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Hot_lahar_at_Santiaguito.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:WorldWideWeb_Icon.png",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
