@@ -1,53 +1,52 @@
 {
-  "date": "2026-12-25T10:59:29.048604+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/25",
+  "date": "2026-12-26T10:38:41.137272+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/26",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1990,
-      "text": "British computer programmer Tim Berners-Lee introduced WorldWideWeb, the world's first web browser and WYSIWYG HTML editor.",
+      "year": 1898,
+      "text": "At the French Academy of Sciences, physicists Pierre and Marie Curie announced the discovery of a new element, naming it radium.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
-        "https://en.wikipedia.org/wiki/WorldWideWeb",
-        "https://en.wikipedia.org/wiki/Web_browser",
-        "https://en.wikipedia.org/wiki/WYSIWYG"
+        "https://en.wikipedia.org/wiki/French_Academy_of_Sciences",
+        "https://en.wikipedia.org/wiki/Pierre_Curie",
+        "https://en.wikipedia.org/wiki/Marie_Curie",
+        "https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries",
+        "https://en.wikipedia.org/wiki/Radium"
       ]
     },
     {
-      "year": 2000,
-      "text": "Russian president Vladimir Putin signed into law a bill officially adopting a new national anthem, with music by Alexander Vasilyevich Alexandrov originally composed for the anthem of the Soviet Union.",
+      "year": 1776,
+      "text": "American Revolutionary War: George Washington led a Continental Army column across the Delaware River to launch a surprise attack against Hessian forces at the Battle of Trenton (painting shown).",
       "sources": [
-        "https://en.wikipedia.org/wiki/Vladimir_Putin",
-        "https://en.wikipedia.org/wiki/National_anthem_of_Russia",
-        "https://en.wikipedia.org/wiki/Alexander_Vasilyevich_Alexandrov",
-        "https://en.wikipedia.org/wiki/State_Anthem_of_the_Soviet_Union"
+        "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+        "https://en.wikipedia.org/wiki/George_Washington",
+        "https://en.wikipedia.org/wiki/Continental_Army",
+        "https://en.wikipedia.org/wiki/George_Washington's_crossing_of_the_Delaware_River",
+        "https://en.wikipedia.org/wiki/Hessian_(soldier)",
+        "https://en.wikipedia.org/wiki/Battle_of_Trenton"
       ]
     },
     {
-      "year": 2024,
-      "text": "After the loss of aircraft systems, Azerbaijan Airlines Flight 8243 crashed near Aktau International Airport while attempting to perform an emergency landing after being hit by a Russian defense missile.",
+      "year": 2025,
+      "text": "Israel recognises Somaliland as an independent state, becoming the first country to do so.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Aircraft_systems",
-        "https://en.wikipedia.org/wiki/Azerbaijan_Airlines_Flight_8243",
-        "https://en.wikipedia.org/wiki/Aktau_International_Airport"
+        "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations"
       ]
     },
     {
-      "year": 2016,
-      "text": "A Tupolev Tu-154 of the Russian Ministry of Defence crashed into the Black Sea shortly after taking off from Sochi International Airport, killing all 92 people on board.",
+      "year": 2015,
+      "text": "A violent tornado moved through several suburbs of Dallas, United States, killing ten and injuring almost 500 others.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Tupolev_Tu-154",
-        "https://en.wikipedia.org/wiki/Ministry_of_Defence_(Russia)",
-        "https://en.wikipedia.org/wiki/2016_Russian_Defence_Ministry_Tupolev_Tu-154_crash",
-        "https://en.wikipedia.org/wiki/Sochi_International_Airport"
+        "https://en.wikipedia.org/wiki/2015_Garland%E2%80%93Rowlett_tornado",
+        "https://en.wikipedia.org/wiki/Dallas"
       ]
     }
   ],
   "image": {
-    "file": "WorldWideWeb_Icon.png",
-    "artist": "This file was made by User:Sven Translation If this image contains text, it can be translated easily into your language. If you need help, contact me Flexible licenses If you want to use this picture with another license than stated below, contact me Contact the author If you need a really fast answer, mail me . If you need only a fast answer, write me here .",
+    "file": "Pierre_Curie_by_Dujardin_c1906.jpg",
+    "artist": "Dujardin",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:WorldWideWeb_Icon.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Pierre_Curie_by_Dujardin_c1906.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
