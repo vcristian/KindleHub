@@ -1,46 +1,47 @@
 {
-  "date": "2026-12-27T10:48:37.659855+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/27",
+  "date": "2026-12-28T11:49:13.975648+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/28",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1985,
-      "text": "The body of murdered American primatologist Dian Fossey was discovered inside her cabin in Volcanoes National Park, Rwanda.",
+      "year": 1612,
+      "text": "Galileo Galilei became the first person to observe the planet Neptune (pictured), although he mistakenly catalogued it as a fixed star.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Primatology",
-        "https://en.wikipedia.org/wiki/Dian_Fossey",
-        "https://en.wikipedia.org/wiki/Volcanoes_National_Park"
+        "https://en.wikipedia.org/wiki/Galileo_Galilei",
+        "https://en.wikipedia.org/wiki/Neptune",
+        "https://en.wikipedia.org/wiki/Fixed_stars"
       ]
     },
     {
-      "year": 1932,
-      "text": "New York City's Radio City Music Hall (pictured) opened with the world's largest auditorium at the time.",
+      "year": 2009,
+      "text": "Tibetan dissident filmmaker Dhondup Wangchen was imprisoned for subversion by Chinese authorities after a secret trial.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Radio_City_Music_Hall"
+        "https://en.wikipedia.org/wiki/Dhondup_Wangchen"
       ]
     },
     {
-      "year": 537,
-      "text": "The reconstructed Hagia Sophia in Constantinople was inaugurated; built as a church, it later became a mosque and a museum.",
+      "year": 2018,
+      "text": "Netflix released Black Mirror: Bandersnatch, its first interactive content for adults.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Hagia_Sophia",
-        "https://en.wikipedia.org/wiki/Constantinople"
+        "https://en.wikipedia.org/wiki/Netflix",
+        "https://en.wikipedia.org/wiki/Black_Mirror%3A_Bandersnatch"
       ]
     },
     {
-      "year": 1939,
-      "text": "A magnitude-7.8 earthquake struck central Turkey, destroying 90 per cent of the buildings in the area and causing more than 32,000 deaths.",
+      "year": 2014,
+      "text": "Indonesia AirAsia Flight 8501 crashed into the Java Sea after the pilots mishandled a non-critical error in the cockpit, which resulted in all 162 people on board being killed in the crash.",
       "sources": [
-        "https://en.wikipedia.org/wiki/1939_Erzincan_earthquake"
+        "https://en.wikipedia.org/wiki/Indonesia_AirAsia_Flight_8501",
+        "https://en.wikipedia.org/wiki/Java_Sea"
       ]
     }
   ],
   "image": {
-    "file": "Dian_Fossey_October_1968.jpg",
-    "artist": "Tribune Publishing, no photographer credited",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Dian_Fossey_October_1968.jpg",
-    "license_url": ""
+    "file": "Neptune_Voyager2_color_calibrated.png",
+    "artist": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
 }
