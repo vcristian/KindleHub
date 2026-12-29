@@ -1,47 +1,54 @@
 {
-  "date": "2026-12-28T11:49:13.975648+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/28",
+  "date": "2026-12-29T11:33:15.836731+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/29",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1612,
-      "text": "Galileo Galilei became the first person to observe the planet Neptune (pictured), although he mistakenly catalogued it as a fixed star.",
+      "year": 1913,
+      "text": "Cecil B. DeMille started filming Hollywood's first feature film, The Squaw Man.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Galileo_Galilei",
-        "https://en.wikipedia.org/wiki/Neptune",
-        "https://en.wikipedia.org/wiki/Fixed_stars"
+        "https://en.wikipedia.org/wiki/Cecil_B._DeMille",
+        "https://en.wikipedia.org/wiki/Hollywood%2C_Los_Angeles",
+        "https://en.wikipedia.org/wiki/The_Squaw_Man_(1914_film)"
       ]
     },
     {
-      "year": 2009,
-      "text": "Tibetan dissident filmmaker Dhondup Wangchen was imprisoned for subversion by Chinese authorities after a secret trial.",
+      "year": 2024,
+      "text": "Jeju Air Flight 2216 crashed at Muan International Airport while attempting to perform a belly-landing after losing engine thrust to a flock of Baikal teal.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Dhondup_Wangchen"
+        "https://en.wikipedia.org/wiki/Jeju_Air_Flight_2216",
+        "https://en.wikipedia.org/wiki/Muan_International_Airport",
+        "https://en.wikipedia.org/wiki/Belly_landing",
+        "https://en.wikipedia.org/wiki/Baikal_teal"
       ]
     },
     {
-      "year": 2018,
-      "text": "Netflix released Black Mirror: Bandersnatch, its first interactive content for adults.",
+      "year": 1959,
+      "text": "American physicist Richard Feynman gave a speech entitled \"There's Plenty of Room at the Bottom\" at Caltech, anticipating the field of nanotechnology.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Netflix",
-        "https://en.wikipedia.org/wiki/Black_Mirror%3A_Bandersnatch"
+        "https://en.wikipedia.org/wiki/Richard_Feynman",
+        "https://en.wikipedia.org/wiki/There's_Plenty_of_Room_at_the_Bottom",
+        "https://en.wikipedia.org/wiki/California_Institute_of_Technology",
+        "https://en.wikipedia.org/wiki/Nanotechnology"
       ]
     },
     {
-      "year": 2014,
-      "text": "Indonesia AirAsia Flight 8501 crashed into the Java Sea after the pilots mishandled a non-critical error in the cockpit, which resulted in all 162 people on board being killed in the crash.",
+      "year": 1928,
+      "text": "The Northern Expedition, a military campaign by the National Revolutionary Army of the Kuomintang, ended with the complete control of the Republic of China.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Indonesia_AirAsia_Flight_8501",
-        "https://en.wikipedia.org/wiki/Java_Sea"
+        "https://en.wikipedia.org/wiki/Northern_Expedition",
+        "https://en.wikipedia.org/wiki/National_Revolutionary_Army",
+        "https://en.wikipedia.org/wiki/Kuomintang",
+        "https://en.wikipedia.org/wiki/Republic_of_China_(1912%E2%80%931949)"
       ]
     }
   ],
   "image": {
-    "file": "Neptune_Voyager2_color_calibrated.png",
-    "artist": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    "file": "Demille_-_c1920_(3x4_cropped).JPG",
+    "artist": "Albert Witzel",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Demille_-_c1920_(3x4_cropped).JPG",
+    "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
 }
