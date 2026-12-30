@@ -1,53 +1,52 @@
 {
-  "date": "2026-12-29T11:33:15.836731+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/29",
+  "date": "2026-12-30T11:19:11.801256+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/30",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1913,
-      "text": "Cecil B. DeMille started filming Hollywood's first feature film, The Squaw Man.",
+      "year": 1902,
+      "text": "The Discovery Expedition under Robert Falcon Scott attained a new Farthest South point in Antarctica.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Cecil_B._DeMille",
-        "https://en.wikipedia.org/wiki/Hollywood%2C_Los_Angeles",
-        "https://en.wikipedia.org/wiki/The_Squaw_Man_(1914_film)"
+        "https://en.wikipedia.org/wiki/Discovery_Expedition",
+        "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+        "https://en.wikipedia.org/wiki/Farthest_South"
       ]
     },
     {
-      "year": 2024,
-      "text": "Jeju Air Flight 2216 crashed at Muan International Airport while attempting to perform a belly-landing after losing engine thrust to a flock of Baikal teal.",
+      "year": 2009,
+      "text": "Due to a rupture of the Lanzhou–Zhengzhou–Changsha pipeline in Shaanxi, China, caused approximately 150,000 l (40,000 US gal) of diesel oil flowed down the Wei River before finally reaching the Yellow River six days later.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Jeju_Air_Flight_2216",
-        "https://en.wikipedia.org/wiki/Muan_International_Airport",
-        "https://en.wikipedia.org/wiki/Belly_landing",
-        "https://en.wikipedia.org/wiki/Baikal_teal"
+        "https://en.wikipedia.org/wiki/Lanzhou%E2%80%93Zhengzhou%E2%80%93Changsha_pipeline",
+        "https://en.wikipedia.org/wiki/Shaanxi",
+        "https://en.wikipedia.org/wiki/Diesel_fuel",
+        "https://en.wikipedia.org/wiki/Yellow_River_oil_spill",
+        "https://en.wikipedia.org/wiki/Wei_River",
+        "https://en.wikipedia.org/wiki/Yellow_River"
       ]
     },
     {
-      "year": 1959,
-      "text": "American physicist Richard Feynman gave a speech entitled \"There's Plenty of Room at the Bottom\" at Caltech, anticipating the field of nanotechnology.",
+      "year": 2006,
+      "text": "The Indonesian ferry MV Senopati Nusantara sank in the Java Sea during a storm, killing at least 400 people.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Richard_Feynman",
-        "https://en.wikipedia.org/wiki/There's_Plenty_of_Room_at_the_Bottom",
-        "https://en.wikipedia.org/wiki/California_Institute_of_Technology",
-        "https://en.wikipedia.org/wiki/Nanotechnology"
+        "https://en.wikipedia.org/wiki/MV_Senopati_Nusantara",
+        "https://en.wikipedia.org/wiki/Java_Sea"
       ]
     },
     {
-      "year": 1928,
-      "text": "The Northern Expedition, a military campaign by the National Revolutionary Army of the Kuomintang, ended with the complete control of the Republic of China.",
+      "year": 2005,
+      "text": "Tropical Storm Zeta (pictured) became a tropical depression, making it the record-breaking 28th tropical cyclone of the 2005 Atlantic hurricane season, the most active in recorded history until 2020.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Northern_Expedition",
-        "https://en.wikipedia.org/wiki/National_Revolutionary_Army",
-        "https://en.wikipedia.org/wiki/Kuomintang",
-        "https://en.wikipedia.org/wiki/Republic_of_China_(1912%E2%80%931949)"
+        "https://en.wikipedia.org/wiki/Tropical_Storm_Zeta",
+        "https://en.wikipedia.org/wiki/Tropical_cyclone",
+        "https://en.wikipedia.org/wiki/2005_Atlantic_hurricane_season"
       ]
     }
   ],
   "image": {
-    "file": "Demille_-_c1920_(3x4_cropped).JPG",
-    "artist": "Albert Witzel",
+    "file": "Scott_of_the_Antarctic_(bw)_(cropped).jpg",
+    "artist": "Henry Maull (1829–1914) and John Fox (1832–1907)",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Demille_-_c1920_(3x4_cropped).JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Scott_of_the_Antarctic_(bw)_(cropped).jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
