@@ -1,52 +1,51 @@
 {
-  "date": "2026-12-30T11:19:11.801256+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/30",
+  "date": "2026-12-31T11:24:58.032791+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/31",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1902,
-      "text": "The Discovery Expedition under Robert Falcon Scott attained a new Farthest South point in Antarctica.",
+      "year": 1972,
+      "text": "Puerto Rican baseball player Roberto Clemente (pictured) died in a plane crash en route to deliver aid to victims of that year's Nicaragua earthquake.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Discovery_Expedition",
-        "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
-        "https://en.wikipedia.org/wiki/Farthest_South"
+        "https://en.wikipedia.org/wiki/Roberto_Clemente",
+        "https://en.wikipedia.org/wiki/1972_Puerto_Rico_DC-7_crash",
+        "https://en.wikipedia.org/wiki/1972_Nicaragua_earthquake"
       ]
     },
     {
-      "year": 2009,
-      "text": "Due to a rupture of the Lanzhou–Zhengzhou–Changsha pipeline in Shaanxi, China, caused approximately 150,000 l (40,000 US gal) of diesel oil flowed down the Wei River before finally reaching the Yellow River six days later.",
+      "year": 1998,
+      "text": "The European Exchange Rate Mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Lanzhou%E2%80%93Zhengzhou%E2%80%93Changsha_pipeline",
-        "https://en.wikipedia.org/wiki/Shaanxi",
-        "https://en.wikipedia.org/wiki/Diesel_fuel",
-        "https://en.wikipedia.org/wiki/Yellow_River_oil_spill",
-        "https://en.wikipedia.org/wiki/Wei_River",
-        "https://en.wikipedia.org/wiki/Yellow_River"
+        "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism",
+        "https://en.wikipedia.org/wiki/Exchange_rate",
+        "https://en.wikipedia.org/wiki/Eurozone",
+        "https://en.wikipedia.org/wiki/Euro"
       ]
     },
     {
-      "year": 2006,
-      "text": "The Indonesian ferry MV Senopati Nusantara sank in the Java Sea during a storm, killing at least 400 people.",
+      "year": 1993,
+      "text": "Brandon Teena, an American trans man, was raped and murdered in Humboldt, Nebraska; his death led to increased lobbying for hate crime laws in the United States.",
       "sources": [
-        "https://en.wikipedia.org/wiki/MV_Senopati_Nusantara",
-        "https://en.wikipedia.org/wiki/Java_Sea"
+        "https://en.wikipedia.org/wiki/Brandon_Teena",
+        "https://en.wikipedia.org/wiki/Trans_man",
+        "https://en.wikipedia.org/wiki/Humboldt%2C_Nebraska",
+        "https://en.wikipedia.org/wiki/Hate_crime_laws_in_the_United_States"
       ]
     },
     {
-      "year": 2005,
-      "text": "Tropical Storm Zeta (pictured) became a tropical depression, making it the record-breaking 28th tropical cyclone of the 2005 Atlantic hurricane season, the most active in recorded history until 2020.",
+      "year": 1986,
+      "text": "Disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico, killing more than 90 people and injuring 140 others.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Tropical_Storm_Zeta",
-        "https://en.wikipedia.org/wiki/Tropical_cyclone",
-        "https://en.wikipedia.org/wiki/2005_Atlantic_hurricane_season"
+        "https://en.wikipedia.org/wiki/Dupont_Plaza_Hotel_arson",
+        "https://en.wikipedia.org/wiki/San_Juan%2C_Puerto_Rico"
       ]
     }
   ],
   "image": {
-    "file": "Scott_of_the_Antarctic_(bw)_(cropped).jpg",
-    "artist": "Henry Maull (1829–1914) and John Fox (1832–1907)",
+    "file": "1972Nicaraguaquake3.jpg",
+    "artist": "United States Geological Survey",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Scott_of_the_Antarctic_(bw)_(cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1972Nicaraguaquake3.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
