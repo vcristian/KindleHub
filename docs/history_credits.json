@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-31T11:24:58.032791+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/31",
+  "date": "2027-01-01T11:45:39.851343+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/01/01",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1972,
-      "text": "Puerto Rican baseball player Roberto Clemente (pictured) died in a plane crash en route to deliver aid to victims of that year's Nicaragua earthquake.",
+      "year": 1801,
+      "text": "Italian astronomer Giuseppe Piazzi discovered the dwarf planet Ceres, naming it after the Roman goddess of agriculture and of motherly love.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Roberto_Clemente",
-        "https://en.wikipedia.org/wiki/1972_Puerto_Rico_DC-7_crash",
-        "https://en.wikipedia.org/wiki/1972_Nicaragua_earthquake"
+        "https://en.wikipedia.org/wiki/Giuseppe_Piazzi",
+        "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+        "https://en.wikipedia.org/wiki/Ceres_(mythology)"
       ]
     },
     {
-      "year": 1998,
-      "text": "The European Exchange Rate Mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.",
+      "year": 2019,
+      "text": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
       "sources": [
-        "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism",
-        "https://en.wikipedia.org/wiki/Exchange_rate",
-        "https://en.wikipedia.org/wiki/Eurozone",
-        "https://en.wikipedia.org/wiki/Euro"
+        "https://en.wikipedia.org/wiki/NASA",
+        "https://en.wikipedia.org/wiki/New_Horizons",
+        "https://en.wikipedia.org/wiki/Trans-Neptunian_object",
+        "https://en.wikipedia.org/wiki/486958_Arrokoth"
       ]
     },
     {
-      "year": 1993,
-      "text": "Brandon Teena, an American trans man, was raped and murdered in Humboldt, Nebraska; his death led to increased lobbying for hate crime laws in the United States.",
+      "year": 1739,
+      "text": "Bouvet Island in the South Atlantic Ocean, the most remote island in the world, was discovered by French explorer Jean-Baptiste Charles Bouvet de Lozier.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Brandon_Teena",
-        "https://en.wikipedia.org/wiki/Trans_man",
-        "https://en.wikipedia.org/wiki/Humboldt%2C_Nebraska",
-        "https://en.wikipedia.org/wiki/Hate_crime_laws_in_the_United_States"
+        "https://en.wikipedia.org/wiki/Bouvet_Island",
+        "https://en.wikipedia.org/wiki/Extremes_on_Earth",
+        "https://en.wikipedia.org/wiki/Jean-Baptiste_Charles_Bouvet_de_Lozier"
       ]
     },
     {
-      "year": 1986,
-      "text": "Disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico, killing more than 90 people and injuring 140 others.",
+      "year": 1773,
+      "text": "The hymn \"Amazing Grace\" was probably first used in a prayer meeting in Olney, England, without the music familiar to modern listeners.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Dupont_Plaza_Hotel_arson",
-        "https://en.wikipedia.org/wiki/San_Juan%2C_Puerto_Rico"
+        "https://en.wikipedia.org/wiki/Hymn",
+        "https://en.wikipedia.org/wiki/Amazing_Grace",
+        "https://en.wikipedia.org/wiki/Olney%2C_Buckinghamshire"
       ]
     }
   ],
   "image": {
-    "file": "1972Nicaraguaquake3.jpg",
-    "artist": "United States Geological Survey",
+    "file": "Costanzo_Angelini,_L'astronomo_Piazzi_1825_ca.jpg",
+    "artist": "Costanzo Angelini",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:1972Nicaraguaquake3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Costanzo_Angelini,_L%27astronomo_Piazzi_1825_ca.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
