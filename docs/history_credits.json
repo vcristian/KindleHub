@@ -1,51 +1,48 @@
 {
-  "date": "2027-01-01T11:45:39.851343+02:00",
-  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/01/01",
+  "date": "2027-01-02T11:07:44.880465+02:00",
+  "text_source": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/01/02",
   "text_license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "events": [
     {
-      "year": 1801,
-      "text": "Italian astronomer Giuseppe Piazzi discovered the dwarf planet Ceres, naming it after the Roman goddess of agriculture and of motherly love.",
+      "year": 1991,
+      "text": "Sharon Pratt Dixon was sworn in as the mayor of Washington, D.C., becoming the first African-American woman to hold the position.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Giuseppe_Piazzi",
-        "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
-        "https://en.wikipedia.org/wiki/Ceres_(mythology)"
+        "https://en.wikipedia.org/wiki/Sharon_Pratt",
+        "https://en.wikipedia.org/wiki/Mayor_of_the_District_of_Columbia",
+        "https://en.wikipedia.org/wiki/African_Americans"
       ]
     },
     {
-      "year": 2019,
-      "text": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
+      "year": 1959,
+      "text": "Luna 1 (replica pictured), the first spacecraft to reach the vicinity of the Moon, was launched by a Vostok rocket from the Baikonur Cosmodrome in the Soviet Union.",
       "sources": [
-        "https://en.wikipedia.org/wiki/NASA",
-        "https://en.wikipedia.org/wiki/New_Horizons",
-        "https://en.wikipedia.org/wiki/Trans-Neptunian_object",
-        "https://en.wikipedia.org/wiki/486958_Arrokoth"
+        "https://en.wikipedia.org/wiki/Luna_1",
+        "https://en.wikipedia.org/wiki/Vostok_(rocket_family)",
+        "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome"
       ]
     },
     {
-      "year": 1739,
-      "text": "Bouvet Island in the South Atlantic Ocean, the most remote island in the world, was discovered by French explorer Jean-Baptiste Charles Bouvet de Lozier.",
+      "year": 1860,
+      "text": "The putative discovery of the planet Vulcan was announced at a meeting at the French Academy of Sciences in Paris.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Bouvet_Island",
-        "https://en.wikipedia.org/wiki/Extremes_on_Earth",
-        "https://en.wikipedia.org/wiki/Jean-Baptiste_Charles_Bouvet_de_Lozier"
+        "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)",
+        "https://en.wikipedia.org/wiki/French_Academy_of_Sciences"
       ]
     },
     {
-      "year": 1773,
-      "text": "The hymn \"Amazing Grace\" was probably first used in a prayer meeting in Olney, England, without the music familiar to modern listeners.",
+      "year": 2022,
+      "text": "Protests and civil unrest broke out in Kazakhstan over the surging price of liquefied petroleum gas, leading to 238 deaths and thousands of injuries across the country in the ensuing days.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Hymn",
-        "https://en.wikipedia.org/wiki/Amazing_Grace",
-        "https://en.wikipedia.org/wiki/Olney%2C_Buckinghamshire"
+        "https://en.wikipedia.org/wiki/2022_Kazakh_unrest",
+        "https://en.wikipedia.org/wiki/Liquefied_petroleum_gas"
       ]
     }
   ],
   "image": {
-    "file": "Costanzo_Angelini,_L'astronomo_Piazzi_1825_ca.jpg",
-    "artist": "Costanzo Angelini",
+    "file": "Mayor_Sharon_Pratt.jpg",
+    "artist": "District of Columbia",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Costanzo_Angelini,_L%27astronomo_Piazzi_1825_ca.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mayor_Sharon_Pratt.jpg",
     "license_url": ""
   },
   "modifications": "Image resized and converted to grayscale; event text may be shortened in dashboard."
